@@ -1,7 +1,7 @@
 # Setup
 Boost for Topic:2  
 Boost for Head Verb:2  
-Boolean Operators: Should  
+Boolean Operators: All Should  
  
 # Result
 questions: 800  
@@ -14,5 +14,12 @@ average answers per question: 1.511250
 non-zero type questions: 716  
 non-zero type precision: 0.014525  
 non-zero type recall: 0.128864  
-answerable count: 726.000000  
-answer same as title: 170.000000  
+answerable count: 726.000000 
+
+# Setup
+Boost for Topic:2  
+Boost for Head Verb:2  
+Boolean Operators: Question Should/Topic Must/Head verb Must
+
+# Result
+ZeroDivisionError
