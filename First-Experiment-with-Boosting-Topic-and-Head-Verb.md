@@ -23,3 +23,11 @@ Boolean Operators: Question Should/Topic Must/Head verb Must
 
 # Result
 ZeroDivisionError
+
+# Setup
+Boost for Topic:2  
+Boost for Head Verb:2  
+Boolean Operators: Question Should/Topic Must/Head verb Should
+
+# Result
+ZeroDivisionError
