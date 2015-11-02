@@ -166,4 +166,40 @@ repetition of the topic word in two different forms(places) causes problems.
     <F.memo></F.memo>
   </meta>
 </question>
-
+<question id="NIILC-ECQA2015-00911-01">
+  <text>太陽系の第五惑星は何という星ですか？</text>
+  <answers>
+    <answer>木星</answer>
+  </answers>
+  <meta>
+    <A.3></A.3>
+    <A.memo></A.memo>
+    <B1>なに＋ひらがな</B1>
+    <B2>A</B2>
+    <B3>科学</B3>
+    <B4>星</B4>
+    <B5>太陽系</B5>
+    <B6>天体名_その他</B6>
+    <B7>惑星</B7>
+    <B.memo></B.memo>
+    <C.1>Select ?x Where { 太陽系 第五惑星 ?x. }</C.1>
+    <C.2>順序</C.2>
+    <C.memo></C.memo>
+    <D.2></D.2>
+    <D.3>唯一</D.3>
+    <D.4>惑星名</D.4>
+    <D.memo></D.memo>
+    <E.1>Y</E.1>
+    <E.2>A</E.2>
+    <E.3>太陽系</E.3>
+    <E.4>主要天体</E.4>
+    <E.5></E.5>
+    <E.6></E.6>
+    <E.7></E.7>
+    <E.8></E.8>
+    <E.memo>表で記載</E.memo>
+    <F.1>N</F.1>
+    <F.2></F.2>
+    <F.memo></F.memo>
+  </meta>
+</question>
