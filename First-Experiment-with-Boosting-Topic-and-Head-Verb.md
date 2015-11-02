@@ -1,7 +1,7 @@
 # Setup
 Boost for Topic:2  
 Boost for Head Verb:2  
-Boolean Operators: All Should  
+Parse of Orig Query by Query Parser + Boolean Query (Boolean Operators: All Should)
  
 # Result
 questions: 800  
@@ -19,7 +19,7 @@ answerable count: 726.000000
 # Setup
 Boost for Topic:2  
 Boost for Head Verb:2  
-Boolean Operators: Question Should/Topic Must/Head verb Must
+Parse of Orig Query by Query Parser + Boolean Query (Boolean Operators: Question Should/Topic Must/Head verb Must)
 
 # Result
 ZeroDivisionError
@@ -27,7 +27,7 @@ ZeroDivisionError
 # Setup
 Boost for Topic:2  
 Boost for Head Verb:2  
-Boolean Operators: Question Should/Topic Must/Head verb Should
+Parse of Orig Query by Query Parser + Boolean Query (Boolean Operators: Question Should/Topic Must/Head verb Should)
 
 # Result
 ZeroDivisionError
@@ -49,6 +49,42 @@ non-zero type questions: 716
 non-zero type precision: 0.014525  
 non-zero type recall: 0.128864  
 answerable count: 726.000000 
+
+# Setup
+Boost for Topic:10  
+Boost for Head Verb:10  
+Orig Query w Inline Boost Parsed by Query Parser
+
+questions: 800
+precision: 0.013000
+recall: 0.110244
+found in titles: 97.000000
+found in docs: 716.000000
+total_answers: 1209.000000
+average answers per question: 1.511250
+non-zero type questions: 716
+non-zero type precision: 0.013547
+non-zero type recall: 0.117691
+answerable count: 726.000000
+answer same as title: 170.000000
+
+# Setup
+Boost for Topic:10  
+Boost for Head Verb:1 
+Orig Query w Inline Boost Parsed by Query Parser
+
+questions: 800
+precision: 0.012875
+recall: 0.109619
+found in titles: 96.000000
+found in docs: 722.000000
+total_answers: 1209.000000
+average answers per question: 1.511250
+non-zero type questions: 716
+non-zero type precision: 0.013547
+non-zero type recall: 0.118389
+answerable count: 726.000000
+answer same as title: 170.000000
 
 # Log
 Remove the following questions from input data because 
@@ -203,3 +239,5 @@ repetition of the topic word in two different forms(places) causes problems.
     <F.memo></F.memo>
   </meta>
 </question>
+
+The questions are all put back as the program is now able to handle them
