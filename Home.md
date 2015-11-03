@@ -5,6 +5,8 @@
 
 # Log for Development
 
+[Experimenting with Different Boost Values for Parts of Questions ](https://github.com/mynlp/qa/wiki/First-Experiment-with-Boosting-Topic-and-Head-Verb)
+
 # Reports
 
 
