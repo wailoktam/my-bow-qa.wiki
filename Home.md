@@ -1,7 +1,7 @@
-# Ideas   
+# Classifiers for Identifying Features Useful for Extracting Docs Containing Answers   
 
-## Features for Learning Whether a Document Containing the Answer is Found:  
-Features do not need extra resources: lucene question score, lucene answer score, all answer words found, all question words found,question topic found, lucene question score of 1st line(para), lucene answer score of 1st line(para), title match answer, title match topic  
+## Features not Including the Answer:  
+Features do not need extra resources: lucene question score, question topic found, lucene question score of 1st line(para), title match topic  
    
 
 # Minute for Meeting
