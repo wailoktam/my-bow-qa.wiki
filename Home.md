@@ -14,7 +14,7 @@
 # Log for Development
 
 [Experimenting with Different Boost Values for Parts of Questions ](https://github.com/mynlp/qa/wiki/First-Experiment-with-Boosting-Topic-and-Head-Verb)  
-[Checking where Answers appear in Docs ](https://drive.google.com/open?id=0B8nyZJ0K27ThUjlzRVBJXzdKZk0)
+[Checking where Answers appear in Docs ](https://drive.google.com/open?id=0B8nyZJ0K27ThUjlzRVBJXzdKZk0)  
 Creating Classifiers for Identifying Features Useful for Extracting Docs Containing Answers  
 
 # Reports
