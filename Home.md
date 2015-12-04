@@ -1,8 +1,8 @@
 # Future Plan for Development   
 
-*finding alternative answers by normalization
-*parsing retrieved documents and construct semantic repr
-*search by semantic classes
+*finding alternative answers by normalization  
+*parsing retrieved documents and construct semantic repr for each sentences such that the whole doc becomes a list of relations between semantic entities
+*search by semantic classes  
 
    
 
