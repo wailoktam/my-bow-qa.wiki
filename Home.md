@@ -2,7 +2,7 @@
 
 *finding alternative answers by normalization  
 *parsing retrieved documents and construct semantic repr for each sentences such that the whole doc becomes a list of relations between semantic entities  
-*search by semantic classes
+*search by semantic classes  
 *if semantic search too difficult, try rewriting questions into a general noun that is the superclass of the answer and see how it works. ie. When is the Meiji Restoration? -> The time of Meiji Restoration
 
    
