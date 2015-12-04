@@ -1,7 +1,9 @@
-# Classifiers for Identifying Features Useful for Extracting Docs Containing Answers   
+# Future Plan for Development   
 
-## Features not Including the Answer:  
-Features do not need extra resources: lucene question score, question topic found, lucene question score of 1st line(para), title match topic  
+*finding alternative answers by normalization
+*parsing retrieved documents and construct semantic repr
+*search by semantic classes
+
    
 
 # Minute for Meeting
@@ -13,6 +15,8 @@ Features do not need extra resources: lucene question score, question topic foun
 
 [Experimenting with Different Boost Values for Parts of Questions ](https://github.com/mynlp/qa/wiki/First-Experiment-with-Boosting-Topic-and-Head-Verb)  
 [Checking where Answers appear in Docs ](https://drive.google.com/open?id=0B8nyZJ0K27ThUjlzRVBJXzdKZk0)
+Creating Classifiers for Identifying Features Useful for Extracting Docs Containing Answers  
+
 # Reports
 
 
