@@ -1,0 +1,1 @@
+[Architecture of Baseline System](https://github.com/mynlp/qa/files/57818/flowchartBase.pdf)
