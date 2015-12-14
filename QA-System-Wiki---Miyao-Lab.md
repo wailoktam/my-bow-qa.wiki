@@ -22,7 +22,7 @@ Creating Classifiers for Identifying Features Useful for Extracting Docs Contain
 
 ## Reports
 
-Statistics of Locations of Answers in Wiki Documents
+[Statistics of Locations of Answers in Wiki Documents ](https://github.com/mynlp/qa/wiki/Statistics-of-Locations-of-Answers-in-Wiki-Documents)  
 
 
 
