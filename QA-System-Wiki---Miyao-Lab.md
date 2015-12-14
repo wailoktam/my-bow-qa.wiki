@@ -22,6 +22,8 @@ Creating Classifiers for Identifying Features Useful for Extracting Docs Contain
 
 ## Reports
 
+Statistics of Locations of Answers in Wiki Documents
+
 
 
 
