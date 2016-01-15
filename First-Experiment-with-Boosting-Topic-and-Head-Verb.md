@@ -52,7 +52,7 @@ answerable count: 726.000000
 
 # Setup
 Boost for Topic:10  
-Boost for Head Verb:10  
+Boost for Head Verb:10   
 Orig Query w Inline Boost Parsed by Query Parser
 
 questions: 800  
@@ -70,7 +70,7 @@ answer same as title: 170.000000
 
 # Setup
 Boost for Topic:10  
-Boost for Head Verb:1 
+Boost for Head Verb:1   
 Orig Query w Inline Boost Parsed by Query Parser
 
 questions: 800  
@@ -107,7 +107,7 @@ answer same as title: 170.000000
 
 # Setup
 Boost for Topic:2  
-Boost for Head Verb:1 
+Boost for Head Verb:1   
 Orig Query w Inline Boost Parsed by Query Parser
 
 questions: 800
