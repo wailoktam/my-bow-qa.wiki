@@ -111,17 +111,17 @@ Boost for Head Verb:1
 Orig Query w Inline Boost Parsed by Query Parser
 
 questions: 800
-precision: 0.012625
-recall: 0.107119
-found in titles: 94.000000
-found in docs: 726.000000
-total_answers: 1209.000000
-average answers per question: 1.511250
-non-zero type questions: 716
-non-zero type precision: 0.013268
-non-zero type recall: 0.115596
-answerable count: 726.000000
-answer same as title: 170.000000
+precision: 0.012625  
+recall: 0.107119  
+found in titles: 94.000000  
+found in docs: 726.000000  
+total_answers: 1209.000000  
+average answers per question: 1.511250  
+non-zero type questions: 716  
+non-zero type precision: 0.013268  
+non-zero type recall: 0.115596  
+answerable count: 726.000000  
+answer same as title: 170.000000  
 
 # Log
 Remove the following questions from input data because 
