@@ -73,18 +73,18 @@ Boost for Topic:10
 Boost for Head Verb:1 
 Orig Query w Inline Boost Parsed by Query Parser
 
-questions: 800
-precision: 0.012875
-recall: 0.109619
-found in titles: 96.000000
-found in docs: 722.000000
-total_answers: 1209.000000
-average answers per question: 1.511250
-non-zero type questions: 716
-non-zero type precision: 0.013547
-non-zero type recall: 0.118389
-answerable count: 726.000000
-answer same as title: 170.000000
+questions: 800  
+precision: 0.012875  
+recall: 0.109619  
+found in titles: 96.000000  
+found in docs: 722.000000  
+total_answers: 1209.000000  
+average answers per question: 1.511250  
+non-zero type questions: 716  
+non-zero type precision: 0.013547  
+non-zero type recall: 0.118389  
+answerable count: 726.000000  
+answer same as title: 170.000000  
 
 # Setup
 Boost for Topic:1  
@@ -92,18 +92,18 @@ Boost for Head Verb:1
 Orig Query w Inline Boost Parsed by Query Parser
 
 
-questions: 800
-precision: 0.012125
-recall: 0.102744
-found in titles: 90.000000
-found in docs: 702.000000
-total_answers: 1209.000000
-average answers per question: 1.511250
-non-zero type questions: 716
-non-zero type precision: 0.012709
-non-zero type recall: 0.110708
-answerable count: 726.000000
-answer same as title: 170.000000
+questions: 800  
+precision: 0.012125  
+recall: 0.102744  
+found in titles: 90.000000  
+found in docs: 702.000000  
+total_answers: 1209.000000  
+average answers per question: 1.511250  
+non-zero type questions: 716  
+non-zero type precision: 0.012709  
+non-zero type recall: 0.110708  
+answerable count: 726.000000  
+answer same as title: 170.000000  
 
 # Setup
 Boost for Topic:2  
