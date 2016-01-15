@@ -55,18 +55,18 @@ Boost for Topic:10
 Boost for Head Verb:10  
 Orig Query w Inline Boost Parsed by Query Parser
 
-questions: 800
-precision: 0.013000
-recall: 0.110244
-found in titles: 97.000000
-found in docs: 716.000000
-total_answers: 1209.000000
-average answers per question: 1.511250
-non-zero type questions: 716
-non-zero type precision: 0.013547
-non-zero type recall: 0.117691
-answerable count: 726.000000
-answer same as title: 170.000000
+questions: 800  
+precision: 0.013000  
+recall: 0.110244  
+found in titles: 97.000000  
+found in docs: 716.000000  
+total_answers: 1209.000000  
+average answers per question: 1.511250  
+non-zero type questions: 716  
+non-zero type precision: 0.013547  
+non-zero type recall: 0.117691  
+answerable count: 726.000000  
+answer same as title: 170.000000  
 
 # Setup
 Boost for Topic:10  
