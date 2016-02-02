@@ -156,25 +156,6 @@ SVM Formulation: C-SVC with C = 1.0
 Radial-basis function with gamma = 0.5        
 Weight for Class 1 = 70       
 Weight for Class 0 = 10      
-Features: para# from top, section para#    
-
-# Result 
- 
-cross evaluation accuracy 0.6785714285714286   
-tp:60.0   
-fp:299.0   
-fn:57.0   
-precision:0.1671309192200557   
-recall:0.5128205128205128   
-f:0.25210084033613445   
-testing accuracy 0.644   
-
-# Setting   
-   
-SVM Formulation: C-SVC with C = 1.0      
-Radial-basis function with gamma = 0.5        
-Weight for Class 1 = 70       
-Weight for Class 0 = 10      
 Features: para# from top, section para# 
 
 # Result
