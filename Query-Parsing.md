@@ -1,10 +1,14 @@
 # Experiment with Boosting Topic and Head Verb During Query Parsing
-* Shared Setup
+* Common Experiment Setup
     * total questions: 800
     * total_answers: 1209.000000      
     * average answers per question: 1.511250          
     * non-zero type questions: 716
-    * answerable count (indicated in question data) : 726.000000          
+    * answerable count (indicated in question data) : 726.000000
+* Common Evaluation Setup 
+    * evaluate by exact match between titles of documents & correct answers         
+        * precision = title of documents exactly the same as one of the answers provided for a question / 10 x question num
+        * recall = title of documents exactly the same as one of the answers provided for a question / num of correct answers for all questions
 
 1. Experiment #1
     * Setup
