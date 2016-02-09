@@ -179,15 +179,15 @@
         * Weight for Class 1 = 70   
         * Weight for Class 0 = 10   
         * Features: para# from top
-* Result
-    * cross evaluation accuracy 0.6792857142857143
-    * tp:35.0
-    * fp:180.0
-    * fn:82.0
-    * precision:0.16279069767441862
-    * recall:0.29914529914529914
-    * f:0.21084337349397592
-    * testing accuracy 0.738 
+    * Result
+        * cross evaluation accuracy 0.6792857142857143
+        * tp:35.0
+        * fp:180.0
+        * fn:82.0
+        * precision:0.16279069767441862
+        * recall:0.29914529914529914
+        * f:0.21084337349397592
+        * testing accuracy 0.738 
 
 1. Experiment #12
     * Setup
