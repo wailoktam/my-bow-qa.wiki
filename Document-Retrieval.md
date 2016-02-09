@@ -14,7 +14,7 @@
 * Common Evaluation Setup
     * evaluate by a match between any word in a document and one of the correct answers         
         * precision = documents actually containing one of the answers and classified as relevant / all documents (out of those retrieved by the questions) classified as relevant for containing one of the answers
-         * recall = documents actually containing one of the answers and classified as relevant / all documents (out of those retrieved by the questions) actually containing one of the answers 
+        * recall = documents actually containing one of the answers and classified as relevant / all documents (out of those retrieved by the questions) actually containing one of the answers 
 
 1. Experiment #1
     * Setup 
