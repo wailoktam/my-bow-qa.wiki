@@ -278,7 +278,7 @@
     * Boost for Head Verb:1  
     * Boolean Operators: All Should 
 
-*Common Evaluation Setup
+* Common Evaluation Setup
     * evaluate by exact match between titles of pages or sections and correct answers         
         * precision = num of titles exactly the same as one of the answers provided for a question / 10 x question num
         * recall = num of titles exactly the same as one of the answers provided for a question / num of correct answers for all questions
