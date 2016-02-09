@@ -2,7 +2,7 @@
 * [progress report](https://github.com/mynlp/qa/wiki/QA-System-Wiki---Miyao-Lab) 
 * tasks
     * [Query Parsing](https://github.com/mynlp/qa/wiki/Query-Parsing)
-    * [Document Retrieval](https://github.com/mynlp/qa/wiki/QA-System-Wiki---Miyao-Lab) 
+    * [Document Retrieval](https://github.com/mynlp/qa/wiki/Document-Retrieval) 
     * Answer Generation
 
  
