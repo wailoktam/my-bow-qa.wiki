@@ -1,3 +1,6 @@
 * 2016-02-09
-    * Wiki revamped  
+    * Job done
+        * wiki revamped
+    * Outstanding/Ongoing Tasks
+        * rework evaluation methods for comparing experiment results  
 
