@@ -1,4 +1,4 @@
-#Experimenting with Searching Different Indices(Sect Index Para Index) and Using Different Titles(Page Title Sect Title) as Answers
+#Experimenting with Searching Different Indices(Sect Index/Para Index) and Using Different Titles(Page Title/Sect Title) as Answers
 
 * Common Experiment Setup
     * total questions: 800
