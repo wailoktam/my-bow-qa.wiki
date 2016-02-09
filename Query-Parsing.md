@@ -1,4 +1,4 @@
-# Experiment with Boosting Topic and Head Verb During Query Parsing
+# Experimenting with Boosting Topic and Head Verb During Query Parsing
 * Common Experiment Setup
     * total questions: 800
     * total_answers: 1209.000000      
