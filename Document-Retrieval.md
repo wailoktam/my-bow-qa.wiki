@@ -56,17 +56,17 @@
        * non-zero type precision: 0.009032  
        * non-zero type recall: 0.071159  
 
-**1. Experiment #4**
-    *** Setup    **
-       *** Search Sect Index     **
-       *** Answer by Page title    **
+1. Experiment #4
+    * Setup    
+       * Search Sect Index     
+       * Answer by Page title    
 
-    *** Result**
-       *** precision: 0.014125    **
-       *** recall: 0.110961    **
-       *** found in titles: 100.000000    **
-       *** found in docs: 535.000000  **
-        **non-zero type precision: 0.014944  **
-       *** non-zero type recall: 0.121128  **
+    * Result
+       * precision: 0.014125    
+       * recall: 0.110961    
+       * found in titles: 100.000000    
+       * found in docs: 535.000000  
+       * non-zero type precision: 0.014944  
+       * non-zero type recall: 0.121128  
 
 
