@@ -1,16 +1,16 @@
 # Ultimate Goal 
 
-* build a deep question answering system 
+  * build a deep question answering system 
 
 # Plan for Development   
 
-1 build a baseline system with simple shallow techniques for comparison
-2 exhaust all shallow techniques first in the first version
-3 add deep techniques to improve performance 
+  1 build a baseline system with simple shallow techniques for comparison
+  1 exhaust all shallow techniques first in the first version
+  1 add deep techniques to improve performance 
 
 # System Architecture 
 
-
+![overallsystem](https://cloud.githubusercontent.com/assets/12331528/13039265/17f1d9fe-d3e0-11e5-9a0e-39c603da7e41.jpg)
 
 # garbage to clean up
 * finding alternative answers by normalization  
