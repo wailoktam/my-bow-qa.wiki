@@ -1,4 +1,6 @@
-# QA System Wiki - Miyao Lab     
+[Overall System Architecture](https://github.com/mynlp/qa/files/72016/overallSystem.pdf)
+
+    
 
 ## Future Plan for Development   
 
