@@ -1,14 +1,19 @@
-[pdftest](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/degoes-consulting/lambdaconf-2015/master/speakers/jdegoes/intro-purescript/presentation.pdf)
+# Ultimate Goal 
 
-https://docs.google.com/viewer?url=${https://github.com/mynlp/qa/files/72016/overallSystem.pdf}
+* build a deep question answering system 
 
-[Overall System Architecture]()
+# Plan for Development   
 
-    
+1 build a baseline system with simple shallow techniques for comparison
+2 exhaust all shallow techniques first in the first version
+3 add deep techniques to improve performance 
 
-## Future Plan for Development   
+# System Architecture 
 
-*finding alternative answers by normalization  
+
+
+# garbage to clean up
+* finding alternative answers by normalization  
 *parsing retrieved documents and construct semantic repr for each sentences such that the whole doc becomes a list of relations between semantic entities  
 *search by semantic classes  
 *if semantic search too difficult, try rewriting questions into a general noun that is the superclass of the answer and see how it works. ie. When is the Meiji Restoration? -> The time of Meiji Restoration
