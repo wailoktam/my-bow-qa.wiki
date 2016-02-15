@@ -1,6 +1,6 @@
-https://docs.google.com/viewer?url=${link_to_raw_pdf}
+[Overall System Architecture](https://docs.google.com/viewer?url=${https://github.com/mynlp/qa/files/72016/overallSystem.pdf})
 
-[Overall System Architecture](https://github.com/mynlp/qa/files/72016/overallSystem.pdf)
+[Overall System Architecture]()
 
     
 
