@@ -1,4 +1,4 @@
-(https://docs.google.com/viewer?url=${https://github.com/mynlp/qa/files/72016/overallSystem.pdf})
+https://docs.google.com/viewer?url=${https://github.com/mynlp/qa/files/72016/overallSystem.pdf}
 
 [Overall System Architecture]()
 
