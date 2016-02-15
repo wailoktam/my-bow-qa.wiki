@@ -10,7 +10,7 @@
 
 # System Architecture 
 
-![overallsystem](https://cloud.githubusercontent.com/assets/12331528/13039265/17f1d9fe-d3e0-11e5-9a0e-39c603da7e41.jpg)
+![overallsystem](https://cloud.githubusercontent.com/assets/12331528/13040299/e4b1f35e-d3ed-11e5-8407-2c7b0b6d0dda.jpg)
 
 # garbage to clean up
 * finding alternative answers by normalization  
