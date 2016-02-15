@@ -1,3 +1,5 @@
+https://docs.google.com/viewer?url=https://raw.githubusercontent.com/degoes-consulting/lambdaconf-2015/master/speakers/jdegoes/intro-purescript/presentation.pdf
+
 https://docs.google.com/viewer?url=${https://github.com/mynlp/qa/files/72016/overallSystem.pdf}
 
 [Overall System Architecture]()
