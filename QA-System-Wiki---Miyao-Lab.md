@@ -13,13 +13,14 @@
 ## Baseline System
 
 ![flowchart](https://cloud.githubusercontent.com/assets/12331528/13040692/aecafca4-d3f2-11e5-8591-148a76795147.jpg)
+
 1. Use the default query parser for Japanese comes with the Lucene search engine library, which just does the following simple things:
     * break a question into words by its morphology analyzer
     * remove stopwords
     * pass the remaining words to search as terms 
-2. Treat one wiki page as a single document
-3. Search for 10 documents with all the terms applying no weight to any of them
-4. Pass the titles of the 10 documents as the answers of the questions supplied
+1. Treat one wiki page as a single document
+1. Search for 10 documents with all the terms applying no weight to any of them
+1. Pass the titles of the 10 documents as the answers of the questions supplied
 
 ![overallsystem](https://cloud.githubusercontent.com/assets/12331528/13040299/e4b1f35e-d3ed-11e5-8407-2c7b0b6d0dda.jpg)
 
