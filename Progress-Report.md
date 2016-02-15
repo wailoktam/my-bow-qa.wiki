@@ -1,3 +1,12 @@
+* 2016-02-15
+    * Modules working on: Document Retrieval
+    * Job done
+        * wiki revamped again
+    * Outstanding/Ongoing Tasks
+        * rework evaluation methods for comparing experiment results  
+            * implementing average precision at K
+
+
 * 2016-02-09
     * Job done
         * wiki revamped
