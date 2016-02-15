@@ -22,7 +22,29 @@
 1. Search for 10 documents with all the terms applying no weight to any of them
 1. Pass the titles of the 10 documents as the answers of the questions supplied
 
-![overallsystem](https://cloud.githubusercontent.com/assets/12331528/13040299/e4b1f35e-d3ed-11e5-8407-2c7b0b6d0dda.jpg)
+## System Under Development
+
+![overallsystem](https://cloud.githubusercontent.com/assets/12331528/13041167/1a0ff67c-d3f8-11e5-9e67-87fc679796ae.jpg)
+
+1. Parse the question with a natural language parser ([Jigg](https://github.com/mynlp/jigg)) that identifies the topic word and the head verb in the question and pass this information together with the output of the default query parser to search
+
+1. Consider the following alternatives as a document when indexing:
+   * section
+   * paragraph
+
+1. Mix the output of the default query parser and the natural language parser used by assigning weights to head verbs and topics different from those assigned to other terms
+
+1. Same as the baseline system for the moment
+
+1. Collect the following information from documents as features for training a classifier
+    * which paragraph it is
+    * how close the search terms are to each other in a sentence contained in a document
+    * what score the lucene search engine gives it
+
+1. Discard some of the titles 
+
+    
+
 
 # garbage to clean up
 * finding alternative answers by normalization  
