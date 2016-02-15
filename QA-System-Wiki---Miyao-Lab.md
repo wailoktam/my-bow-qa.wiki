@@ -43,6 +43,11 @@
 
 1. Discard some of the titles 
 
+# Experiment Results
+
+## Treating Pages/Sections/Paragraphs as Documents
+| `git status` | List all *new or modified* files |
+| `git diff` | Show file differences that **haven't been** staged |
     
 
 
