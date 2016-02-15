@@ -1,12 +1,12 @@
 # Ultimate Goal 
 
-  * build a deep question answering system 
+* build a deep question answering system 
 
 # Plan for Development   
 
-  1 build a baseline system with simple shallow techniques for comparison
-  1 exhaust all shallow techniques first in the first version
-  1 add deep techniques to improve performance 
+1. build a baseline system with simple shallow techniques for comparison
+1. exhaust all shallow techniques first in the first version
+1. add deep techniques to improve performance 
 
 # System Architecture 
 
