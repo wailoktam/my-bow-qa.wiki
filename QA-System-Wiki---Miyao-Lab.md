@@ -6,7 +6,7 @@
 
 1. build a baseline system with simple shallow techniques for comparison
 1. exhaust all shallow techniques first in the first version
-1. add deep techniques to improve performance 
+1. further apply deep techniques to improve performance 
 
 # System Architecture 
 
