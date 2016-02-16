@@ -47,11 +47,21 @@
 
 ## Treating Pages/Sections/Paragraphs as Documents
 
+### Evaluate by Matching Titles to Answers
+
+
 | **Doc** | Paragraph |Paragraph |Section |Section | Page |
 | --- | --- | --- | --- | --- | ---|
 | **Answer** | Section Title | Page Title | Page Title  | Section Title| Page Title |
 | **Precision** | 0.44 | 1.05 | 1.41 | 0.83 | 1.21 |
 | **Recall** | 4.08 | 8.81 | 11.1 | 6.51 | 10.27 |
+
+### Evaluate by Matching Content to Answers 
+
+| **Doc** | Section |Paragraph | 
+| --- | --- | --- |
+| **Precision@10** | 15.05 | 9.81 | 
+| **Mean Reciprocal Rank** | 1.745 | 1.18 | 
 
 
 
