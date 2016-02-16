@@ -47,11 +47,11 @@
 
 ## Treating Pages/Sections/Paragraphs as Documents
 
-| `Doc` | Paragraph |Paragraph |Section |Section | Page |
+| **Doc** | Paragraph |Paragraph |Section |Section | Page |
 | --- | --- | --- | --- | --- | ---|
-| **Answer** |  | |  | | |
-| **Precision** |  | | | | |
-| **Recall** | | | | | |
+| **Answer** | Section Title | Page Title | Page Title  | Section Title| Page Title |
+| **Precision** | 0.44 | 1.05 | 1.41 | 0.83 | 1.21 |
+| **Recall** | 4.08 | 8.81 | 11.1 | 6.51 | 10.27 |
 
 
 
