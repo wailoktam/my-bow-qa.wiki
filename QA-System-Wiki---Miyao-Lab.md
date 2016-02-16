@@ -49,9 +49,9 @@
 
 | `Doc` | Paragraph |Paragraph |Section |Section | Page |
 | --- | --- | --- | --- | --- | ---|
-| `**Answer**` |  | |  | | |
-| `**Precision**` |  | | | | |
-| `**Recall**` | | | | | |
+| **Answer** |  | |  | | |
+| **Precision** |  | | | | |
+| **Recall** | | | | | |
 
 
 
