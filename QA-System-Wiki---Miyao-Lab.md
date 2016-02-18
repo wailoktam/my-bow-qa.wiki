@@ -63,6 +63,8 @@
 | **Precision@10** | 15.05 | 9.81 | 
 | **Mean Reciprocal Rank** | 1.745 | 1.18 | 
 
+#### Precision@K when Treating Paragraphs as Documents 
+
 ![figure_1](https://cloud.githubusercontent.com/assets/12331528/13132777/2f910502-d639-11e5-8d51-126cef0011b7.png)
 
 
