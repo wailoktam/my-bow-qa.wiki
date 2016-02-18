@@ -61,7 +61,7 @@
 | **Doc** | Section |Paragraph | 
 | --- | --- | --- |
 | **Precision@10** | 15.05 | 9.81 | 
-| **Mean Reciprocal Rank** | 1.745 | 1.18 | 
+| **Mean Reciprocal Rank** | 0.28 | 0.21 | 
 
 #### Precision@K when Treating Sections as Documents 
 
