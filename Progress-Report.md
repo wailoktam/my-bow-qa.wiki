@@ -1,10 +1,12 @@
-* 2016-02-15
+* 2016-02-19
     * Modules working on: Document Retrieval
     * Job done
-        * wiki revamped again
+        * evaluation by average precision @ k and mean reciprocal rank implemented
+        * result of evaluation uploaded to wiki
     * Outstanding/Ongoing Tasks
-        * rework evaluation methods for comparing experiment results  
-            * implementing average precision at K
+        * reevaluate the approach of treating a whole page as a document
+        * indexing still running on server
+
 
 
 * 2016-02-09
