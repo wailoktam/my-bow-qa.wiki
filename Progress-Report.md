@@ -3,6 +3,7 @@
     * Job done
         * evaluation by average precision @ k and mean reciprocal rank implemented
         * result of evaluation uploaded to wiki
+        * now possible to retrieve sentences with the best proximity score
     * Outstanding/Ongoing Tasks
         * reevaluate the approach of treating a whole page as a document
         * indexing still running on server
