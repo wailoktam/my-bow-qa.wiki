@@ -58,10 +58,14 @@
 
 ### Evaluate by Matching Content to Answers 
 
-| **Doc** | Section |Paragraph | 
-| --- | --- | --- |
-| **Precision@10** | 15.05 | 9.81 | 
-| **Mean Reciprocal Rank** | 0.28 | 0.21 | 
+| **Doc** | Page | Section | Paragraph | 
+| --- | --- | --- | --- |
+| **Precision@10** | 25.41 | 15.05 | 9.81 | 
+| **Mean Reciprocal Rank** | 0.44 | 0.28 | 0.21 | 
+
+#### Precision@K when Treating Pages as Documents 
+
+![figure_3](https://cloud.githubusercontent.com/assets/12331528/13209607/1e67677a-d969-11e5-9779-7b8c15857e57.png)
 
 #### Precision@K when Treating Sections as Documents 
 
@@ -70,6 +74,9 @@
 #### Precision@K when Treating Paragraphs as Documents 
 
 ![figure_1](https://cloud.githubusercontent.com/assets/12331528/13132777/2f910502-d639-11e5-8d51-126cef0011b7.png)
+
+
+
 
 
 
