@@ -1,3 +1,12 @@
+* 2016-02-26
+    * Modules working on: Answer Generation
+    * Job done
+        * solving an issue with getting libsvm to output probabilities instead of labels
+    * Outstanding/Ongoing Tasks
+        * Retrieving sentences containing answers
+
+
+
 * 2016-02-19
     * Modules working on: Document Retrieval
     * Job done
