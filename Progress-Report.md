@@ -1,7 +1,17 @@
+* 2016-03-07
+    * Modules working on: Answer Generation
+    * Job done
+        * Creating index of sentences
+    * Outstanding/Ongoing Tasks
+        * Found strange result when getting probabilities from libsvm using experiment data
+        * Comparing codes come with textbook using sample data from textbook with my revision of the codes running on experiment data
+        * Cleaning sentences for being used as filter when searching (needed for getting lucene score of sentences)  
+
+
 * 2016-02-26
     * Modules working on: Answer Generation
     * Job done
-        * solving an issue with getting libsvm to output probabilities instead of labels
+        * Getting libsvm to output probabilities instead of labels
     * Outstanding/Ongoing Tasks
         * Retrieving sentences containing answers
 
