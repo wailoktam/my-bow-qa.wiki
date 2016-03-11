@@ -1,3 +1,13 @@
+* 2016-03-11
+    * Modules working on: Answer Generation
+    * Job done
+        * Creating Training Data Including Feature Values for Every Sentence
+        * Failed to Solve Problem with Libsvm Producing Different Result When Turning On Probabilities
+        * Training with Spark by Sample Code
+    * Outstanding/Ongoing Tasks
+        * Rank Sentences by Obtaining Probabilities from Classification by Spark SVM
+        
+
 * 2016-03-07
     * Modules working on: Answer Generation
     * Job done
