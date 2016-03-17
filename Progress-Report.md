@@ -1,11 +1,10 @@
-* 2016-03-11
+* 2016-03-17
     * Modules working on: Answer Generation
     * Job done
-        * Creating Training Data Including Feature Values for Every Sentence
-        * Failed to Solve Problem with Libsvm Producing Different Result When Turning On Probabilities
-        * Training with Spark by Sample Code
+        * Success with Training a Classifier Using Sentences from Documents Retrieved by Paragraphs with best Lucene Score (answers of 29 questions out of a total of 800 can be found in all sentences in these documents)
+        * Success with Ranking the Sentences and Obtaining Accuracy of the Best One Sentence (answers of 12 questions out of the ceiling 29 can be obtained from the best sentence for each question)
     * Outstanding/Ongoing Tasks
-        * Rank Sentences by Obtaining Probabilities from Classification by Spark SVM
+        * Train More Classifiers Using Sentences from Documents Retrieved by Sections/Pages
         
 
 * 2016-03-07
