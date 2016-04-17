@@ -1,3 +1,11 @@
+* 2016-04-17
+    * Modules working on: Input layer of a separate baseline system based on  Ming Tan, Cicero dos Santos, Bing Xiang & Bowen Zhou. 2015 for comparison
+    * Job Done
+        * Splitting sentences into words using Kuromoji
+        * Creating a word2vec model of the whole wiki
+    * Outstanding/Ongoing Tasks
+        * Getting distribution of sentence length to determine input layer dimension
+
 * 2016-03-17
     * Modules working on: Answer Generation
     * Job done
