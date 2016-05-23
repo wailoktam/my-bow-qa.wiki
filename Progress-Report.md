@@ -1,3 +1,23 @@
+* 2016-04-23
+    * Modules working on: the whole network of a separate baseline system based on  Ming Tan, Cicero dos Santos, Bing Xiang & Bowen Zhou. 2015 for comparison
+    * Job Done
+        * Tried Arch 1.0 
+            * Reshape 100x100 input data to 10000 
+            * Left:
+                * Dense(200, activation='tanh', input_dim=10000)
+　　　　　       * Reshape((1,200))
+                * Convolution1D(10, 3)
+                * Activation('relu')
+            * Right:   
+                * Dense(200, activation= 'tanh', input_dim=10000))
+                * Reshape((1,200))
+                * Convolution1D(10, 3)
+                * Activation('relu')
+            * Merge([LEFT,RIGHT], mode='cos', dot_axes=1))
+            * Lambda(lambda x: 1-x))
+        * Get Error fr Arch 1.0
+            * Getting "theano.function was asked to create a function computing outputs given certain inputs, but the provided input variable at index 2 is not part of the computational graph needed to compute the outputs: lambda_1_target.
+
 * 2016-04-17
     * Modules working on: Input layer of a separate baseline system based on  Ming Tan, Cicero dos Santos, Bing Xiang & Bowen Zhou. 2015 for comparison
     * Job Done
