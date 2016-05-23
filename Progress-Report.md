@@ -18,23 +18,23 @@
         * Output fr Arch 1.0
             * Getting "theano.function was asked to create a function computing outputs given certain inputs, but the provided input variable at index 2 is not part of the computational graph needed to compute the outputs: lambda_1_target.
             * Loss: NAN
- * Tried Arch 1.0 
-            * Reshape 100x100 input data to 10000 
-            * Left:
-                * Dense(200, activation='tanh', input_dim=10000)
-　　　　　       * Reshape((1,200))
-                * Convolution1D(10, 3)
-                * Activation('relu')
+ * Tried Arch 1.1     
+            * Reshape 100x100 input data to 10000     
+            * Left:    
+                * Dense(200, activation='tanh', input_dim=10000)    
+　　　　　       * Reshape((1,200))    
+                * Convolution1D(10, 3)    
+                * Activation('relu')    
             * Right:   
-                * Dense(200, activation= 'tanh', input_dim=10000))
-                * Reshape((1,200))
-                * Convolution1D(10, 3)
-                * Activation('relu')
-            * Merge([LEFT,RIGHT], mode='cos', dot_axes=1))
-            * Lambda(lambda x: 1-x))
-        * Output fr Arch 1.0
-            * Getting "theano.function was asked to create a function computing outputs given certain inputs, but the provided input variable at index 2 is not part of the computational graph needed to compute the outputs: lambda_1_target.
-            * Loss: NAN
+                * Dense(200, activation= 'tanh', input_dim=10000))    
+                * Reshape((1,200))    
+                * Convolution1D(10, 3)    
+                * Activation('relu')    
+            * Merge([LEFT,RIGHT], mode='cos', dot_axes=1))    
+            * Lambda(lambda x: 1-x))    
+        * Output fr Arch 1.0        
+            * Getting "theano.function was asked to create a function computing outputs given certain inputs, but the provided input variable at index 2 is not part of the computational graph needed to compute the outputs: lambda_1_target.    
+            * Loss: NAN    
 
 
 * 2016-04-17
