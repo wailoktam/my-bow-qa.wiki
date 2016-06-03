@@ -18,6 +18,7 @@
         * Try my implementation of Arch 1.0 on the InsuranceQA data used in Feng et al(2015)
         * Try different input matrix shape (reduce all zero vectors)
         * Use Glove for creating word vectors
+        * Move to Arch 2.0 (Shared Weights, Best Performance)in Feng et al(2015)
         * Replace the mysterious FC layer with an RNN 
 
 * 2016-04-23
