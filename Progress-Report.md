@@ -1,5 +1,27 @@
+* 2016-06-03    
+    * Modules working on: the whole network of a separate baseline system based on  [Minwei Feng, Bing Xiang, Michael R. Glass, Lidan Wang, Bowen Zhou. 2015](http://arxiv.org/abs/1508.01585) for comparison
+    * Job Done
+        * Finish Arch 1.0 (separate weight for Q & A, FC->CONV)
+        * Some parameters are set at a different  value due to implementation and execution issues
+            * margin 0.09 -> 0 
+            * filter# 1000 -> 10
+        * Fed w 100 (token number per sentences) x 100 (word vector length)
+        * Evaluation result: 
+             * 0.5 Accuracy (chosen for quick implementation) compared w 41.7/39.5 Top 1 Precision in Feng et al (2015)
+        * Possible cause of poor performance:
+            * filling in too many all-zero vectors 
+            * wrong interpretation of the mysterious FC layer w a dimension that does not match the input
+            * different parameters
+            * partly due to the poor performance of the original arch (the simplest but the worst in Feng et al
+            * poorly trained word vector by word2vec
+    * To Do
+        * Try my implementation of Arch 1.0 on the InsuranceQA data used in Feng et al(2015)
+        * Try different input matrix shape (reduce all zero vectors)
+        * Use Glove for creating word vectors
+        * Replace the mysterious FC layer with an RNN 
+
 * 2016-04-23
-    * Modules working on: the whole network of a separate baseline system based on  Ming Tan, Cicero dos Santos, Bing Xiang & Bowen Zhou. 2015 for comparison
+    * Modules working on: the whole network of a separate baseline system based on  [Minwei Feng, Bing Xiang, Michael R. Glass, Lidan Wang, Bowen Zhou. 2015](http://arxiv.org/abs/1508.01585) for comparison
     * Job Done
         * Tried Arch 1.0 
             * Reshape 100x100 input data to 10000 
