@@ -1,3 +1,37 @@
+* 2016-06-23
+    * Modules working on: another baseline system based on attention mechanism [dos Santos et al. 2016](http://arxiv.org/abs/1602.03609) 
+    * Job Done
+        *Clone [somebody else's implementation] (https://github.com/codekansas/keras-language-modeling)
+        *Get it working [here][https://github.com/wailoktam/keras-language-modeling]
+        *Result after 100 epoch:
+             *Top-1 Precision: [0.428]
+             *MRR: [0.5760980037392689]
+        *Data Analysis: Found dominating majority of Yes/No questions
+        *Split data by question words(what/who/what/where/why/how/others) of questions and Evaluate:
+             *otherTest1
+                  *Top-1 Precision: 0.436693
+                  *MRR: 0.583844
+             *whyTest1
+                  *Top-1 Precision: 0.390244
+                  *MRR: 0.553643
+             *whereTest1
+                  *Top-1 Precision: 0.394737
+                  *MRR: 0.554224
+             *whoTest1
+                  *Top-1 Precision: 0.500000
+                  *MRR: 0.619944
+             *howTest1
+                  *Top-1 Precision: 0.366197
+                  *MRR: 0.535426
+             *whenTest1
+                  *Top-1 Precision: 0.375000
+                  *MRR: 0.569967
+             *whatTest1
+                  *Top-1 Precision: 0.390123
+    *To Do
+         * Check the content of otherTest1 in details (Not all non-5w1h questions go to others)    
+         * Run on Japanese wiki data
+
 * 2016-06-03    
     * Modules working on: the whole network of a separate baseline system based on  [Minwei Feng, Bing Xiang, Michael R. Glass, Lidan Wang, Bowen Zhou. 2015](http://arxiv.org/abs/1508.01585) for comparison
     * Job Done
