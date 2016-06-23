@@ -1,9 +1,9 @@
 * 2016-06-23
     * Modules working on: another baseline system based on attention mechanism [dos Santos et al. 2016](http://arxiv.org/abs/1602.03609) 
-    * Job Done　　　　
-        *Clone [somebody else's implementation] (https://github.com/codekansas/keras-language-modeling)　　　　
-        *Get it working [here][https://github.com/wailoktam/keras-language-modeling]　　　　
-        *Result after 100 epoch:    
+    * Job Done    　　　　
+        *Clone [somebody else's implementation] (https://github.com/codekansas/keras-language-modeling)　　　　  
+        *Get it working [here][https://github.com/wailoktam/keras-language-modeling]    　　　　
+        *Result after 100 epoch:        
              *Top-1 Precision: [0.428]    
              *MRR: [0.5760980037392689]    
         *Data Analysis: Found dominating majority of Yes/No questions    
