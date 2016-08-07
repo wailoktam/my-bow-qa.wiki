@@ -1,3 +1,17 @@
+* 2016-08-07    
+    * Modules working on: another baseline system based on attention mechanism [dos Santos et al. 2016](http://arxiv.org/abs/1602.03609) 
+    * Job Done    
+        * Rerun with some changes in objective function after some bugs are fixed in [somebody else's implementation] (https://github.com/codekansas/keras-language-modeling) by the original author
+        * Report no difference in performance
+        * find [another implementation in Theano](https://github.com/white127/insuranceQA-cnn-lstm) which claims to produce result similar to the author of the paper.
+   * Modules working on: baseline system for [reading comprehension](http://uclmr.github.io/ai4exams/_papers/1506.03340.pdf)
+    * Job Done
+        * Find the [source] (https://github.com/thomasmesnard/DeepMind-Teaching-Machines-to-Read-and-Comprehend)
+        * As the source is implemented in a package called "blocks", going thru [document of blocks](http://blocks.readthedocs.io/en/latest/) and getting [examples](https://github.com/mila-udem/blocks-examples) to work.
+
+
+
+
 * 2016-06-23
     * Modules working on: another baseline system based on attention mechanism [dos Santos et al. 2016](http://arxiv.org/abs/1602.03609) 
     * Job Done    　　　　
