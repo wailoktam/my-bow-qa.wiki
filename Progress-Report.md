@@ -1,3 +1,15 @@
+* 2016-08-21    
+    * Modules working on: WikiQA data 
+    * Job Done     
+        * Put in json format for sharing    
+        * Extract vocabulary (separate vocabulary for base and inflected forms)
+        * Convert tokens to indices in vocabulary for use in training program    
+    * To do   
+        * Debugging (Now only questions and answers are generated correctly. Training/Test/Dev sets are empty)
+        * Add short answers     
+
+
+
 * 2016-08-07    
     * Modules working on: another baseline system based on attention mechanism [dos Santos et al. 2016](http://arxiv.org/abs/1602.03609) 
     * Job Done    
