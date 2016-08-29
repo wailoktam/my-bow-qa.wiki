@@ -1,3 +1,12 @@
+* 2016-08-27    
+    * Modules working on: WikiQA data/Query Formulation
+        
+    * Job Done
+        * Finish processing WikiQA data in json format  
+        * First version of query formulation based on http://trec.nist.gov/pubs/trec11/papers/usc.hermjakob.pdf
+    * To do    
+        * Debugging (Now query formulation rules mess up the data)
+
 * 2016-08-21    
     * Modules working on: WikiQA data 
     * Job Done     
