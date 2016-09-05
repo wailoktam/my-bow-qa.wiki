@@ -1,3 +1,18 @@
+* 2016-09-05
+     * Modules working on: WikiQA data/Query Formulation
+        
+    * Job Done
+        * Train 100 epoch with simple query formulation:
+             * Top-1 Precision: 0.376518
+             * MRR: 0.550335
+        * Train 100 epoch without formulation:
+            * Top-1 Precision: 0.370370    
+            * MRR: 0.559743 
+    * To do    
+        * Train 1000 epoch
+        * Create more complicated query formulation rules
+
+
 * 2016-08-27    
     * Modules working on: WikiQA data/Query Formulation
         
