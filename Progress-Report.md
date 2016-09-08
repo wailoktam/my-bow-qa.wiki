@@ -1,16 +1,28 @@
-* 2016-09-05
+* 2016-09-08
      * Modules working on: WikiQA data/Query Formulation
         
     * Job Done
-        * Train 100 epoch with simple query formulation:
+        * Train 100 epochs with simple query formulation (question words replaced by zero + change word order to declarative):
              * Top-1 Precision: 0.376518
              * MRR: 0.550335
-        * Train 100 epoch without formulation:
+        * Train 100 epochs without formulation:
             * Top-1 Precision: 0.370370    
             * MRR: 0.559743 
-    * To do    
-        * Train 1000 epoch
-        * Create more complicated query formulation rules
+
+        * Train 1000 epochs with formulation (question words replaced by zero + change word order to declarative): 
+           * Top-1 Precision: 0.358025
+           * MRR: 0.544598
+        * Train 1000 epochs  without formulation:    
+            * Top-1 Precision: 0.436214    
+            * MRR: 0.594481 
+      * TO do:   
+        * Train with change word order to declarative + no replacement of question words       
+        * Train with replacement of question words by zero +  no change in word order    
+        * Find bugs in training    
+        * Trying query formulation with insurance data    
+
+    
+ 
 
 
 * 2016-08-27    
