@@ -1,14 +1,14 @@
-WikiQA (YANG 2015):
+WikiQA (YANG 2015):   
 
-MAP: 0.6520 
-MRR: 0.6652
+    * MAP: 0.6520    
+    * MRR: 0.6652   
 
-WikiQA (dos Santos 2016):
+WikiQA (dos Santos 2016):   
 
-MAP: 0.6886 
-MRR: 0.6957
+    * MAP: 0.6886     
+    * MRR: 0.6957   
 
 
-InsuraceQA
+InsuraceQA  (dos Santos 2016)   
 
-Top1: 71.7/66.4
+    * Top1: 71.7/66.4   
