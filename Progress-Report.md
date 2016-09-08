@@ -15,11 +15,14 @@
         * Train 1000 epochs  without formulation:    
             * Top-1 Precision: 0.436214    
             * MRR: 0.594481 
-      * TO do:   
+      * To do:   
         * Train with change word order to declarative + no replacement of question words       
         * Train with replacement of question words by zero +  no change in word order    
         * Find bugs in training    
         * Trying query formulation with insurance data    
+      * [Baseline performance here](https://github.com/mynlp/qa/wiki/Baseline-Performance) 
+
+
 
     
  
