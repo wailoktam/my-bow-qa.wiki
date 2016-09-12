@@ -1,3 +1,16 @@
+* 2016-09-12
+     * Modules working on: WikiQA data/Query Formulation
+     * Job Done:
+         * Train 1000 epoch with question words replaced by zeros:    
+             * Top-1 Precision: 0.288066    
+             * MRR: 0.484206
+        * Train 1000 epoch with changed word order:    
+             * Top-1 Precision: 0.412955    
+             * MRR: 0.586496        
+
+
+
+
 * 2016-09-08
      * Modules working on: WikiQA data/Query Formulation
         
