@@ -6,7 +6,20 @@
              * MRR: 0.484206
         * Train 1000 epoch with changed word order:    
              * Top-1 Precision: 0.412955    
-             * MRR: 0.586496        
+             * MRR: 0.586496     
+        * Train 1000 epoch with changed word order for where only:    
+             * Top-1 Precision: 0.432099   
+             * MRR: 0.0.592036
+         * Train 1000 epoch with changed word order for when only:    
+             * Top-1 Precision: 0.372470   
+             * MRR: 0.558415
+         * Train 1000 epoch with changed word order for what only:    
+             * Top-1 Precision: 0.316872   
+             * MRR: 0.504918
+         * Train 1000 epoch with no change in word order but excluding question with less than 3 words:    
+             * Top-1 Precision: 0.395062   
+             * MRR: 0.578043
+         
 
 
 
