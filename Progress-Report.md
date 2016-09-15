@@ -1,4 +1,4 @@
-* 2016-09-12
+* 2016-09-15
      * Modules working on: WikiQA data/Query Formulation
      * Job Done:
          * Train 1000 epoch with question words replaced by zeros:    
@@ -19,6 +19,12 @@
          * Train 1000 epoch with no change in word order but excluding question with less than 3 words:    
              * Top-1 Precision: 0.395062   
              * MRR: 0.578043
+         * Manually check 100 of [the result of simple reformulation on where questions ](https://kmcs.nii.ac.jp/apps/gitlab/wailoktam/insurace_qa_python/blob/master/debugWhere)
+              * 52/100 of questions are not grammatical (excluding mismatch between "human names" and "located at")
+       * To do:
+         * Complex reformulation rules based on parsing result
+
+          
          
 
 
