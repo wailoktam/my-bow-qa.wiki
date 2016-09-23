@@ -1,3 +1,15 @@
+* 2015-09-22    
+    * Modules working on: WikiQA data/Query Formulation
+    * Job Done:
+        * fix all where questions by hand    
+        * Train 1000 epoch with where questions fixed by hand    
+            * Top-1 Precision: 0.407407    
+            * MRR: 0.584425  
+    * To do:
+        * Check for bugs when incorporating fixed questions 
+        * Try the same on insurance data   
+
+
 * 2016-09-15
      * Modules working on: WikiQA data/Query Formulation
      * Job Done:
@@ -9,7 +21,7 @@
              * MRR: 0.586496     
         * Train 1000 epoch with changed word order for where only:    
              * Top-1 Precision: 0.432099   
-             * MRR: 0.0.592036
+             * MRR: 0.592036
          * Train 1000 epoch with changed word order for when only:    
              * Top-1 Precision: 0.372470   
              * MRR: 0.558415
