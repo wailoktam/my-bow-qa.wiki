@@ -1,3 +1,13 @@
+* 2015-09-26    
+    * Modules working on: WikiQA data/Query Formulation
+    * Job Done:
+        * train with only where questions fixed by hand    
+        * Train 100 epoch with where questions fixed by hand    
+            * Top-1 Precision: 0.529412    
+            * MRR: 0.656818  
+
+
+
 * 2015-09-22    
     * Modules working on: WikiQA data/Query Formulation
     * Job Done:
