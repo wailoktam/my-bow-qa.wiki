@@ -5,6 +5,14 @@
         * Train 100 epoch with where questions fixed by hand    
             * Top-1 Precision: 0.529412    
             * MRR: 0.656818  
+        * train with only where questions     
+        * Train 100 epoch with where questions fixed by hand    
+            * Top-1 Precision: 0.470588    
+            * MRR: 0.644029
+
+
+
+
 
 
 
