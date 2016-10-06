@@ -1,3 +1,20 @@
+* 2015-10-6    
+    * Modules working on: InsuraceQA data/Query Formulation
+    * Job Done:
+        * train with 200 questions fixed by hand    
+        * Train 1000 epoch with first 200 questions fixed by hand    
+            * Top-1 Precision: 0.016949    
+            * MRR: 0.065476  
+        * train with the original 200 questions     
+        * Train 1000 epoch with first 200 questions
+            * Top-1 Precision: 0.016949    
+            * MRR: 0.070165
+   * To Do:
+       * Apparently some bugs are producing the strange Precision/MRR values
+       * Trace the bug causing the strange Prec/MRR values (probably confusing integers with strings when looking for keys of questions/answers)
+
+
+
 * 2015-09-26    
     * Modules working on: WikiQA data/Query Formulation
     * Job Done:
@@ -6,7 +23,7 @@
             * Top-1 Precision: 0.529412    
             * MRR: 0.656818  
         * train with only where questions     
-        * Train 100 epoch with where questions fixed by hand    
+        * Train 100 epoch with where questions   
             * Top-1 Precision: 0.470588    
             * MRR: 0.644029
 
