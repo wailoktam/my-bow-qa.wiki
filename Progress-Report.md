@@ -1,4 +1,16 @@
-* 2015-10-6    
+* 2016-10-6
+    * Modules working on: InsuraceQA data/Query Formulation
+    * Job Done:
+       * found the cause of strange precision/mrr when testing data fixed by hand: integers are used as keys for questions and lexical items but json does not allow integers as keys of dictionaries
+       * tried not saving a dictionary in json format but storing list of dictionaries as a json file but it causes unresolvable problems when reading each item of the list
+       * give up using json formatted data and go back to using pickled dictionaries and list instead
+       * regenerated the pickled data
+   * To do:
+       * change the training program to incorporated data fixed by hand and put in json format (format conversion)  
+       
+
+
+* 2016-10-6    
     * Modules working on: InsuraceQA data/Query Formulation
     * Job Done:
         * train with 200 questions fixed by hand    
