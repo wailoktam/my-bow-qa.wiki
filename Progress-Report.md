@@ -1,3 +1,19 @@
+* 2016-10-18
+    * Modules working on: InsuraceQA data/Query Formulation
+    * Job Done:
+        * use pickled dictionary or list for input to training   
+        * Train 100 epoch with 200 questions fixed by hand   
+            * Top-1 Precision: 0.000000   
+            * MRR: 0.049952   
+       * Train 100 epoch with the same number of unfixed questions   
+            * Top-1 Precision: 0.016949    
+            * MRR: 0.071378    
+
+    * To Do:
+        * look for reasons for weird result
+
+
+
 * 2016-10-6
     * Modules working on: InsuraceQA data/Query Formulation
     * Job Done:
