@@ -1,3 +1,54 @@
+* 2016-10-20 / namgi
+  * Survey for my own research
+    * Tian, F., Dai, H., Bian, J., Gao, B., Zhang, R., & Chen, E. (2014). A Probabilistic Model for Learning Multi-Prototype Word Embeddings. The 25th International Conference on Computational Linguistics.
+      * "build muti embedding vectors to represent different meaning of a word respectively"
+      * suggest method which have scalability and be efficient to be trained with big data.
+      * treat word occurence as `finite mixture model`, so it can compute multi-pattern of one word.
+      * to calculate pattern of word occurence, they use EM (Expectation-Maximizaion) algorithm.
+      * other parts seem like original word2vec
+      * same with (Huang et al., 2012) because of evaluation
+      * evaluation set and method is also same
+      * w2v < suggested model < EHModel (Huang et al., 2012)
+      * source code is open, https://github.com/Microsoft/distributed_skipgram_mixture
+      * but it is implemented by C++, so I need (maybe much) time to understand this
+
+    * Vu, T., & Parker, D. S. (2016). K-Embeddings: Learning Conceptual Embeddings for Words using Context. Presented at the Proceedings of NAACL-HLT.
+      * add contextual distinctions to word embeddings
+      * suggust novel method for multi-prototype word embedding
+      * do K-means clustering with raw data
+      * feature is 'context term', means 'window words'. in this paper, window size is 5
+      * clustering result will be annoataion for raw words
+      * do word embedding process, maybe seems like revised word2vec
+      * training data : wikipedia english, 2014/11/29
+      * pre-processing : tokenizaiton, convert to lower-case, filtering terms with lower freq. than 5
+      * using 'Semantic-Syntactic Word Relationship test set', used in word2vec papers
+      * CBOW(baseline), 64.94%, suggested model, 91.49%
+      * too rough to implement methodology
+      * anyway word embedding for word embedding maybe works well.
+
+    * Camacho-Collados, J., Pilehvar, M. T., & Navigli, R. (2016). Nasari: Integrating explicit knowledge and corpus statistics for a multilingual representation of concepts and entities. Artificial Intelligence, 240, 36–64. http://doi.org/10.1016/j.artint.2016.07.005
+      * suggest multi-lingual word embedding, NASARI
+      * suggest novel method to make word embedding using external database which contain Wikipedia,  BabelNet, etc.
+      * term which occur in subset-corpus is recognized by the data of reference-corpus. for example, s-c is Wiki, r-c is BabelNet
+      * with hypergeometric distribution, vector is calculated with r-c's sense + s-c's window terms
+      * there are three type of vector : lexical (orignal), embedded (w2v format), unified (advanced lexical : multi-lingual)
+      * I only concern 'word sense disambiguation' experiment, SemEval-2007/2013/2015 WSD task dataset is used for evaluation
+      * not always state-of-the-arts, but most
+      * data is open in NASARI web site
+      * it is out of my interest because it use extetnal-knowledge such as BabelNet, but this methodology which combine knowledge database, dictionary would make best perfomance in recent research
+      * so I need to study these area
+
+  * Module of Tam-san's project
+    * Job Done:
+      * set up GPU server to run his code
+      * key error report such as shareTestV2.py
+      * check that code run completely
+
+    * To do:
+      * Following to indication of Tam-san, do something for code running
+      * survey Query Formulation method for improving performance
+
+
 * 2016-10-18
     * Modules working on: InsuraceQA data/Query Formulation
     * Job Done:
