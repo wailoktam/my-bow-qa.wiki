@@ -3,13 +3,12 @@
     * Tian, F., Dai, H., Bian, J., Gao, B., Zhang, R., & Chen, E. (2014). A Probabilistic Model for Learning Multi-Prototype Word Embeddings. The 25th International Conference on Computational Linguistics.
     * Vu, T., & Parker, D. S. (2016). K-Embeddings: Learning Conceptual Embeddings for Words using Context. Presented at the Proceedings of NAACL-HLT.
     * Camacho-Collados, J., Pilehvar, M. T., & Navigli, R. (2016). Nasari: Integrating explicit knowledge and corpus statistics for a multilingual representation of concepts and entities. Artificial Intelligence, 240, 36–64. http://doi.org/10.1016/j.artint.2016.07.005
-    
+
   * Module of Tam-san's project
     * Job Done:
       * set up GPU server to run his code
       * key error report such as shareTestV2.py
       * check that code run completely
-
     * To do:
       * Following to indication of Tam-san, do something for code running
       * survey Query Formulation method for improving performance
