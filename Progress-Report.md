@@ -13,6 +13,7 @@
       * Train 20 batch x 100 epoch with 200 sample fixed by hand
         * Top-1 Precision: 0.016667
         * MRR: 0.044367
+      * it seems like the problem of sample's size: 200 is too small
     * To do:
       * Following to indication of Tam-san, do something for code running
       * Trying to change entities to `Entity`  in insuranceQA data
