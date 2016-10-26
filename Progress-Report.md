@@ -1,3 +1,23 @@
+* 2016-10-26 / namgi
+  * Survey for my own research
+    * Danushka Bollegala, Alsuhaibani Mohammed, Takanori Maehara and Ken-Ichi Kawarabayashi (2016): "Joint word representation learning using a corpus and a semantic lexicon", in Proceedings of the 30th AAAI Conference on Artificial Intelligence (AAAI'16), Phoenix, Arizona, Unitate States, February 12--17, 2016, to appear.
+
+  * Module of Tam-san's project
+    * Job Done:
+      * import codekansas's work to update LSTM model
+      * generate new word embedding file for testing
+      * set up gitlab's projects
+      * Train 20 batch x 100 epoch with 200 origin sample
+        * Top-1 Precision: 0.050847
+        * MRR: 0.145787
+      * Train 20 batch x 100 epoch with 200 sample fixed by hand
+        * Top-1 Precision: 0.016667
+        * MRR: 0.044367
+    * To do:
+      * Following to indication of Tam-san, do something for code running
+      * Trying to change entities to `Entity`  in insuranceQA data
+
+
 * 2016-10-20 / namgi
   * Survey for my own research
     * Tian, F., Dai, H., Bian, J., Gao, B., Zhang, R., & Chen, E. (2014). A Probabilistic Model for Learning Multi-Prototype Word Embeddings. The 25th International Conference on Computational Linguistics.
