@@ -27,6 +27,7 @@
       * Split the repository containing all the preprocessing programs (insurace_qa_python) to 3 repositories, each containing only programs for handling one set of data (insuranceQA V1/insuranceQA V2/WikiQA ) ---edited by Tam
       * Create a new repository containing a new set of preprocessing programs for the TrecQA data --edited by Tam (to be discussed with Miyao)
       * Trying to change entities to `Entity`  in insuranceQA data (?) ---edited by Tam
+        * adoption of [Teaching Machines to Read and Comprehend](https://arxiv.org/abs/1506.03340), just one of candidates --- commented by namgi
 
 
 * 2016-10-20 / namgi
