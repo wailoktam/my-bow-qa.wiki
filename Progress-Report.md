@@ -7,10 +7,10 @@
       * import codekansas's work to update LSTM, Attention model
       * generate new word embedding file for testing
       * set up gitlab's projects
-      * Train 20 batch x 100 epoch with 200 sample in train set
+      * Train 20 batch x 100 epoch with 200 sample in train set, unfixed question
         * Top-1 Precision: 0.050847
         * MRR: 0.145787
-      * Train 20 batch x 100 epoch with 200 sample in test set
+      * Train 20 batch x 100 epoch with 200 sample in test set, unfixed question
         * Top-1 Precision: 0.016667
         * MRR: 0.044367
       * it seems like the problem of sample's size: 200 is too small
