@@ -5,7 +5,7 @@
       * Two choices:
         * Try the test on TrecQA
         * Trust the result of testing manually fixed question on WikiQA and proceed with developing a probablistic grammar based on annotation (crowd sourcing possible?)
-       * Looking for existing tools for preordering in translation that can be adapted to developing such a probablistic grammar
+     * Now looking for existing tools for preordering in translation that can be adapted to developing such a probablistic grammar
 
 * 2016-10-26 / namgi 
   * Survey for my own research
