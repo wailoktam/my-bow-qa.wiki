@@ -1,4 +1,13 @@
-* 2016-10-26 / namgi
+* 2016-10-28 / Tam
+  * Findings:
+      * The serious drop in performance when testing with small amount of insuraceQA data means that we cannot test manually fixed question. 
+  * To Do:
+      * Two choices:
+        * Try the test on TrecQA
+        * Trust the result of testing manually fixed question on WikiQA and proceed with developing a probablistic grammar based on annotation (crowd sourcing possible?)
+       * Looking for existing tools for preordering in translation that can be adapted to developing such a probablistic grammar
+
+* 2016-10-26 / namgi 
   * Survey for my own research
     * Danushka Bollegala, Alsuhaibani Mohammed, Takanori Maehara and Ken-Ichi Kawarabayashi (2016): "Joint word representation learning using a corpus and a semantic lexicon", in Proceedings of the 30th AAAI Conference on Artificial Intelligence (AAAI'16), Phoenix, Arizona, Unitate States, February 12--17, 2016, to appear.
 
@@ -15,8 +24,9 @@
         * MRR: 0.044367
       * it seems like the problem of sample's size: 200 is too small
     * To do:
-      * Following to indication of Tam-san, do something for code running
-      * Trying to change entities to `Entity`  in insuranceQA data
+      * Split the repository containing all the preprocessing programs (insurace_qa_python) to 3 repositories, each containing only programs for handling one set of data (insuranceQA V1/insuranceQA V2/WikiQA ) ---edited by Tam
+      * Create a new repository containing a new set of preprocessing programs for the TrecQA data --edited by Tam (to be discussed with Miyao)
+      * Trying to change entities to `Entity`  in insuranceQA data (?) ---edited by Tam
 
 
 * 2016-10-20 / namgi
