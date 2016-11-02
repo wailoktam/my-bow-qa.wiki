@@ -1,3 +1,21 @@
+* 2016-11-02 / namgi 
+  * Survey paper
+    * Di Wang, & Nyberg, E. (2015). A Long Short-Term Memory Model for Answer Sentence Selection in Question Answering. Acl.
+    * Hermann, K. M., Grefenstette, E., Espeholt, L., Kay, W., Suleyman, M., & Blunsom, P. (2015, June 10). Teaching Machines to Read and Comprehend. arXiv.org.
+
+  * Module of Tam-san's project
+    * Job Done:
+      * Set up automatic-qusetion-generation library
+      * Split pre-processing code with raw-data set in gitLab
+
+    * Now Working:
+      * Make a code to pre-process TrecQA data
+
+    * To do:
+      * Check QA model's performance with TrecQA data
+      * search novel method for query reformulation with entity recognition
+
+
 * 2016-10-28 / Tam
   * Findings:
       * The serious drop in performance when testing with small amount of insuraceQA data means that we cannot test manually fixed question. 
