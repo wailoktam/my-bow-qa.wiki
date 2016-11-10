@@ -1,3 +1,20 @@
+* 2016-11-10 / namgi 
+  * Module of Tam-san's project
+    * Job Done:
+      * Pre-process TrecQA data : small, full set
+      * Commit used code and data-set in gitLab
+      * Train 20 batch x 100 epoch with small TrecQA data
+        * Top-1 Precision: 0.641791 
+        * MRR: 0.738134
+      * Train 10 batch x 100 epoch with full TrecQA data
+        * Top-1 Precision: 0.707865 
+        * MRR: 0.806902
+      * This run is just for test : not optimized parameter
+
+    * To do:
+      * Optimize parameter in codecnasas's model
+      * search novel method for query reformulation with entity recognition
+
 * 2016-11-02 / namgi 
   * Survey paper
     * Di Wang, & Nyberg, E. (2015). A Long Short-Term Memory Model for Answer Sentence Selection in Question Answering. Acl.
