@@ -1,3 +1,15 @@
+* 2016-11-10 / Tam
+  * Module Working on:
+    * Query Formulation (It now becomes answer formulation)
+  * Job Done:
+    * Done with the 1st version of  a simple rule-based question classification module (Subj Question/Obj Question classification by POS order) for the original questions
+    * Get Namgi to make some [question generation code](http://www.cs.cmu.edu/~ark/mheilman/questions/) done for someone's PhD to work
+  * To Do:
+    * Improve the question classification module for the original questions
+    * Use the question generation code by somebody to generate question from answers
+    * Select from the multiple questions generated based on the result of question classification
+    * Use the matched original questions and generated questions for training and testing
+
 * 2016-11-10 / namgi 
   * Module of Tam-san's project
     * Job Done:
