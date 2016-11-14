@@ -15,7 +15,8 @@ QA based on TRECQA and recognized by ACL as [state-of-the-art](https://www.aclwe
 * Output: one of the documents
 
 
-QA based on QA and recognized by ACL as state-of-the-art = document classification:
-    * Input: a unique subset of candidate documents (spoken of as "answer") for each question
-    * Output: one of the documents
+QA based on StanfordQA = reading comprehension:
+
+* Input: a unique subset of candidate documents (spoken of as "answer") for each question
+* Output: one of the documents
 
