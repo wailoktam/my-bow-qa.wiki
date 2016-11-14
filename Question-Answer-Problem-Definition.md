@@ -1,8 +1,8 @@
 We restrict our discussion to factoid questions only, excluding non-factoid questions that demand for inference and yes/no questions   
 
-Q(uestion) A(nswering) by Common Sense = what we should aim at:    
-    * Input: a large set of unstructured documents 
-    * Output: a noun phrase 
+Q(uestion) A(nswering) by Common Sense = what we should aim at:        
+    * Input: a large set of unstructured documents     
+    * Output: a noun phrase     
 
 QA based on TRECQA and recognized by ACL as [state-of-the-art](https://www.aclweb.org/aclwiki/index.php?title=Question_Answering_(State_of_the_art)) = document classification:
     * Arch: 
