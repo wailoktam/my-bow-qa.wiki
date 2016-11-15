@@ -29,6 +29,7 @@ QA based on StanfordQA = reading comprehension:
      * output two positions in the given document
 * Input: a single document (spoken of as "context") for each question
 * Output: a fragment of the document
+* Figure: https://github.com/mynlp/qa/files/591162/rcexplained.pdf
 
 Conclusion
 Real QA = QA by Common Sense = Document Classification -> Reading Comprehension (The documented classified as a match would be used as the input for reading comprehension)
