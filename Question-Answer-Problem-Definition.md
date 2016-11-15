@@ -32,6 +32,7 @@ QA based on StanfordQA = reading comprehension:
 * Figure: 
 ![](https://cloud.githubusercontent.com/assets/12331528/20294185/9ebf45ca-ab3f-11e6-8458-6d7f1acc48a3.jpg)
 
-Conclusion
-Real QA = QA by Common Sense = Document Classification -> Reading Comprehension (The documented classified as a match would be used as the input for reading comprehension)
+Conclusion    
+* Real QA = QA by Common Sense 
+* = Document Classification -> Reading Comprehension (The documented classified as a match would be used as the input for reading comprehension)
 
