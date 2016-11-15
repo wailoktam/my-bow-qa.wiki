@@ -19,13 +19,13 @@ QA based on StanfordQA = reading comprehension:
 * Arch ([Xiong 2016](https://arxiv.org/pdf/1611.01604v1.pdf)) :
     * After passing thru an attention model,input(question and document) concatenated
     * 1 stack of NN 
-    * last stack
+    * last stack    
        1. max pooling network
-          input: prev estimated start, prev estimated end, current state of last stack
-          output: estimated start
+           * input: prev estimated start, prev estimated end, current state of last stack
+           * output: estimated start
        2. max pooling network
-          input: estimated start fr 1, prev estimated end, current state of last stack
-          output: estimated end
+           * input: estimated start fr 1, prev estimated end, current state of last stack
+           * output: estimated end
      * output two positions in the given document
 * Input: a single document (spoken of as "context") for each question
 * Output: a fragment of the document
