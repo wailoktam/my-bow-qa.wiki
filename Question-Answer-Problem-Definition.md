@@ -5,7 +5,7 @@ Q(uestion) A(nswering) by Common Sense = what we should aim at:
 * Output: a noun phrase     
 
 QA based on TRECQA and recognized by ACL as [state-of-the-art](https://www.aclweb.org/aclwiki/index.php?title=Question_Answering_(State_of_the_art)) = document classification:
-* Arch (dos Santos 2016):     
+* Arch ([dos Santos 2016](https://arxiv.org/abs/1602.03609)):     
     * 2 stacks of N(eural) N(etworks) 
     * one accepts the question embedding
     * the other accepts the answer embedding
@@ -16,7 +16,7 @@ QA based on TRECQA and recognized by ACL as [state-of-the-art](https://www.aclwe
 
 
 QA based on StanfordQA = reading comprehension:
-* Arch (Xiong 2016) :
+* Arch ([Xiong 2016](https://arxiv.org/pdf/1611.01604v1.pdf)) :
     * After passing thru an attention model,input(question and document) concatenated
     * 1 stack of NN 
     * last stack
