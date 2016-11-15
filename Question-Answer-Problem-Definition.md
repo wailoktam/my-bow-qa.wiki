@@ -5,18 +5,31 @@ Q(uestion) A(nswering) by Common Sense = what we should aim at:
 * Output: a noun phrase     
 
 QA based on TRECQA and recognized by ACL as [state-of-the-art](https://www.aclweb.org/aclwiki/index.php?title=Question_Answering_(State_of_the_art)) = document classification:
-* Arch:     
-    * 2 N(eural) N(etworks)
+* Arch (dos Santos 2016):     
+    * 2 stacks of N(eural) N(etworks) 
     * one accepts the question embedding
     * the other accepts the answer embedding
     * merged together by a similarity function as loss function
-    * output two classes: match or no match
+    * output one of two classes: match or no match
 * Input: a unique subset of candidate documents (spoken of as "answer") for each question
 * Output: one of the documents
 
 
 QA based on StanfordQA = reading comprehension:
+* Arch (Xiong 2016) :
+    * After passing thru an attention model,input(question and document) concatenated
+    * 1 stack of NN 
+    * last stack
+       1. max pooling network
+          input: prev estimated start, prev estimated end, current state of last stack
+          output: estimated start
+       2. max pooling network
+          input: estimated start fr 1, prev estimated end, current state of last stack
+          output: estimated end
+     * output two positions in the given document
+* Input: a single document (spoken of as "context") for each question
+* Output: a fragment of the document
 
-* Input: a unique subset of candidate documents (spoken of as "answer") for each question
-* Output: one of the documents
+Conclusion
+Real QA = QA by Common Sense = Document Classification -> Reading Comprehension (The documented classified as a match would be used as the input for reading comprehension)
 
