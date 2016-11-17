@@ -1,3 +1,19 @@
+* 2016-11-17 / namgi 
+  * Papers Survey
+    * Li, J., & Jurafsky, D. (2015). Do multi-sense embeddings improve natural language understanding?. arXiv preprint arXiv:1506.01070.
+
+  * Module of Tam-san's project
+    * Job Done:
+      * Download/Study StanfordQA data-set
+      * Make 'question_term : real_terms' dictionary(below qTerm) with WikiQA
+    * Now Working:
+      * Adjust qTerm data to train WikiQA data
+      * Check the effect of qTerm to performance
+    * To do:
+      * Evaluate performance with baseline (original WikiQA)
+      * Check whether qTerm methodology works well or not
+      * if need, make new qTerm entity recognition system.
+
 * 2016-11-10 / Tam
   * Module Working on:
     * Query Formulation (It now becomes answer formulation)
@@ -22,7 +38,6 @@
         * Top-1 Precision: 0.707865 
         * MRR: 0.806902
       * This run is just for test : not optimized parameter
-
     * To do:
       * Optimize parameter in codecnasas's model
       * search novel method for query reformulation with entity recognition
