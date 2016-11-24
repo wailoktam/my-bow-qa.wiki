@@ -1,3 +1,13 @@
+* 2016-11-24 / tam
+  * Module Working on:
+    * Query Formulation (It now becomes answer formulation)
+  * Job Done:
+    * Done with the 1st very buggy version of a complete system that calls the question generation codes based on the result of the rule-based question classification module 
+  * To Do:
+    * Remove several major bugs of the system
+    * Train and Evaluate with the processed data
+
+      
 * 2016-11-24 / namgi 
   * Module of Tam-san's project
     * Job Done:
