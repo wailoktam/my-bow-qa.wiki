@@ -1,3 +1,19 @@
+* 2016-11-24 / namgi 
+  * Module of Tam-san's project
+    * Job Done:
+      * Train 200 batch x 10 epoch with Pre-process StanfordQA data-set(SQuAD)
+        * Top-1 Precision: 0.741911 
+        * MRR: 0.842635
+      * Train 20 batch x 20 epoch with origin WikiQA data
+        * Top-1 Precision: 0.436214 
+        * MRR: 0.626701
+      * Train 20 batch x 20 epoch with processed WikiQA data by Question Term Replacing
+        * Top-1 Precision: 0.386831 
+        * MRR: 0.593040
+    * To do:
+      * Search for better usage of Question Term
+      * Combine all data-set and codekansas code : make new repository for combined system
+
 * 2016-11-17 / namgi 
   * Papers Survey
     * Li, J., & Jurafsky, D. (2015). Do multi-sense embeddings improve natural language understanding?. arXiv preprint arXiv:1506.01070.
@@ -37,6 +53,7 @@
       * Train 10 batch x 100 epoch with full TrecQA data
         * Top-1 Precision: 0.707865 
         * MRR: 0.806902
+      * This run is just fo
       * This run is just for test : not optimized parameter
     * To do:
       * Optimize parameter in codecnasas's model
