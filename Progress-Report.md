@@ -1,3 +1,33 @@
+* 2016-11-24 / namgi
+
+  * My own research
+    * Pipeline problem
+      * There are several researches for Word Sense Induction
+      * There are no research for adopting the result of WSI to new document : but only one
+    * Li & Jurafsky (2015)
+      * to the my best of knowledge, it is only one paper for WSI pipeline to other NLP task
+      * but its conclusion is that : WSI is not effective for performance improvement of NLP.
+        if you want to increase performance, just use more dimension of term vector.
+      * I think it has some limitation :
+        * they use CRP(Chinese Restaurant Process) algorithm for pipeline : then other algorithm?
+        * their WSI is 69% accuracy for SCWS dataset : maybe it is too low?
+        * they compare 300-dimension with 100-dimension + WSI : there are not 300-dim + WSI
+    * There is implementation of this paper by author : https://github.com/jiweil/mutli-sense-embedding
+      * it consist of both Java and Python, and lack of data
+      * I'm trying to implement the model of Li & Jurafsky using this codes
+ 
+  * Module of Tam-san's project
+    * Job Done:
+      * Re-train SQuAD data as 1 paragraph -> 1 answers
+      * Check question term dictionary
+        * there are several 'multi-terms answers' : can't be simply converted w2v embedding
+        * simple 2-dimension graph with one term answers : all terms are scattered, not clustered
+        * in my opinion, it may not have similarity between question terms
+
+    * To do:
+      * Treat multi-terms answers's word vector
+      * Combine all data-set and codekansas code : make new repository for combined system
+
 * 2016-11-24 / tam
   * Module Working on:
     * Query Formulation (It now becomes answer formulation)
