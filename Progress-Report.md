@@ -1,4 +1,4 @@
-* 2016-11-24 / namgi
+* 2016-12-01 / namgi
 
   * My own research
     * Pipeline problem
