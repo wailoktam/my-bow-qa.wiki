@@ -1,14 +1,14 @@
 * 2016-12-01 / tam
   * Module Working on:
     * Query Formulation (It now becomes answer formulation)
-    * To Do: 
-        * Still waiting for program to finish on Nii normal server
+        * To Do: 
+            * Still waiting for program to finish on Nii normal server
   * Module Working on:
     * Answer Classification
-    Job done:
-        * Keep only what, when, where, who questions in both transformed data (question words replaced by random answers) and control data and retrain
-    To do:
-        * Waiting for program to finish on Amazon server    
+        * Job done:
+            * Keep only what, when, where, who questions in both transformed data (question words replaced by random answers) and control data and retrain
+        * To do:
+            * Waiting for program to finish on Amazon server    
 
 * 2016-12-01 / namgi
 
