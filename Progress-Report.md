@@ -6,7 +6,8 @@
   * Module Working on:
     * Answer Classification
         * Job done:
-            * Keep only what, when, where, who questions in both transformed data (question words replaced by random answers) and control data and retrain
+            * Keep only what, when, where, who questions in both transformed data (question words replaced by random 
+answers) and control data (Result reported previously is based on mixing untransformed data (Why, how questioned with no answer noun phrase to be replaced) with transformed data. This is found to make ML less effective)
         * To do:
             * Waiting for program to finish on Amazon server    
 
