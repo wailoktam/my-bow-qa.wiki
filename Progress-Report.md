@@ -14,7 +14,10 @@
         * they compare 300-dimension with 100-dimension + WSI : there are not 300-dim + WSI
     * There is implementation of this paper by author : https://github.com/jiweil/mutli-sense-embedding
       * it consist of both Java and Python, and lack of data
-      * I'm trying to implement the model of Li & Jurafsky using this codes
+
+    * To do:
+      * implement the model of Li & Jurafsky (2015) by myself
+      * study for CRP algorithm, search alternative
  
   * Module of Tam-san's project
     * Job Done:
