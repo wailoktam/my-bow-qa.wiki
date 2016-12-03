@@ -1,3 +1,14 @@
+* 2016-12-03 / tam
+  * Module Working on:
+    * Answer Classification
+        * Job done:
+            * Train by keeping only what, when, where, who questions in both transformed data:
+                * Top 1 Prec: 0.5043
+                * MRR: 0.6689
+
+        * To do:
+            * Waiting for program to finish on Amazon server    
+
 * 2016-12-01 / tam
   * Module Working on:
     * Query Formulation (It now becomes answer formulation)
