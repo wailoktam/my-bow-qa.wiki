@@ -2,12 +2,13 @@
   * Module Working on:
     * Answer Classification
         * Job done:
-            * Train by keeping only what, when, where, who questions in both transformed data:
+            * Train by keeping only what, when, where, who questions in transformed data:
                 * Top 1 Prec: 0.5043
                 * MRR: 0.6689
-
-        * To do:
-            * Waiting for program to finish on Amazon server    
+           * Train by keeping only what, when, where, who questions in untransformed data:
+                * Top 1 Prec: 0.5478
+                * MRR: 0.6902
+ 
 
 * 2016-12-01 / tam
   * Module Working on:
