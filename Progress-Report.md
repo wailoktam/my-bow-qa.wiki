@@ -1,4 +1,4 @@
-* 2016-12-01 / namgi
+* 2016-12-08 / namgi
   * Module of Tam-san's project
     * Job Done:
       * Performance Test with re-train SQuAD data
@@ -7,12 +7,10 @@
         * Question sentence used proper noun might cause very high performance
       * Question reformulation with candidate answer
         * to make one vector value with multi-term : head, foot, average
-        * simple 2-dimension graph with one term answers : all terms are scattered, not clustered
-        * in my opinion, it may not have similarity between question terms
-
+        * all of those method, terms are scattered, not clustered
     * To do:
-      * Treat multi-terms answers's word vector
-      * Combine all data-set and codekansas code : make new repository for combined system
+      * revise SQuAD training data for making dev-set
+      * check cosine distance between original/replaced question with answers
 
 
 * 2016-12-03 / tam
