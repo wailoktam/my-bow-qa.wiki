@@ -8,6 +8,13 @@
            * Train by keeping only what, when, where, who questions in untransformed data:
                 * Top 1 Prec: 0.5478
                 * MRR: 0.6902
+       * To do:
+           * try with dependency vector
+           * try with different sets of name entities 
+           * try input created by applying various vector operations to the input and something else (like POS) 
+    * Question  Formulation
+        * To do:
+            * waiting for question generation to finish on nii server
  
 
 * 2016-12-01 / tam
