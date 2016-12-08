@@ -1,3 +1,20 @@
+* 2016-12-01 / namgi
+  * Module of Tam-san's project
+    * Job Done:
+      * Performance Test with re-train SQuAD data
+        * Top-1 Precision: 0.945601
+        * MRR: 0.967829
+        * Question sentence used proper noun might cause very high performance
+      * Question reformulation with candidate answer
+        * to make one vector value with multi-term : head, foot, average
+        * simple 2-dimension graph with one term answers : all terms are scattered, not clustered
+        * in my opinion, it may not have similarity between question terms
+
+    * To do:
+      * Treat multi-terms answers's word vector
+      * Combine all data-set and codekansas code : make new repository for combined system
+
+
 * 2016-12-03 / tam
   * Module Working on:
     * Answer Classification
