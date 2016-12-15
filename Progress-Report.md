@@ -1,3 +1,20 @@
+* 2016-12-15 / namgi
+  * Module of Tam-san's project
+    * Job Done:
+      * Question reformulation with candidate answer
+        * use Stanford NER library to collect candidate answer in WikiQA Corpus
+        * search one NER term which has closest distance with all good answer, when is replaced with 'who' in all question
+        * try to train `one NER term + question - 'who'` data and test
+          * only 'who' question data, and batch 10 X epoch 100
+          * Top-1 Precision: 0.529412 
+          * MRR: 0.696870
+        * baseline result
+          * NOT replaced, orginal data, and batch 10 X epoch 100
+          * Top-1 Precision:0.470588 
+          * MRR: 0.650140
+    * To do:
+      * make whoQA with WikiQA, SQuADQA, and others.
+
 * 2016-12-08 / namgi
   * Module of Tam-san's project
     * Job Done:
