@@ -1,3 +1,16 @@
+* 2016-12-15 / tam
+  * Module Working on:
+    * Answer Classification
+        * Job done:
+            * Create a dependency vector of the whole wiki
+            * Train by keeping what, when, where, who questions in transformed data (random answers of other questions), trainable embedding:
+                * Top-1 Prec: 0.556522    
+                * MRR: 0.688734    
+
+    * Question  Formulation
+        * To do:
+            * still waiting for question generation to finish on nii server
+
 * 2016-12-15 / namgi
   * Module of Tam-san's project
     * Job Done:
