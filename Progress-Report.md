@@ -8,7 +8,15 @@
                 * MRR: 0.688734 (value for trainable normal embedding of the QA data: 0.6689)      
             * Train by keeping what, when, where, who questions in transformed data (random answers of other questions), untrainable embedding:
                 * Top-1 Prec: 0.521739    
-                * MRR: 0.681826   
+                * MRR: 0.681826  
+            * Train by keeping what, when, where, who questions in untransformed data, untrainable embedding:
+                * Top-1 Pre: 0.556522
+                * MRR: 0.683993    
+            * Train by keeping what, when, where, who questions in untransformed data, untrainable embedding:
+                * Top-1 Prec: 0.504348
+                * MRR: 0.637423
+
+
         * To do:
             * Regenerating training and evaluation data for control experiment (Now running)
             * Replacing questions with named entities with minimum cos distance to all answers in the training set in the dependency-based vector space and repeat regeneration, training and evaluation (What Namgi is doing with normal embeddings)
