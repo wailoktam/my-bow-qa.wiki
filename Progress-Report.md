@@ -1,3 +1,14 @@
+* 2016-12-22 / namgi
+  * Module of Tam-san's project
+    * Job Done:
+      * Make a plot with dependency embedding
+        * as same WikiQA embedding, ner term and candidate answers are scattered.
+      * Search replace term for 'who'
+        * jason, bacon will be used for experiment
+    * To do:
+      * Make SQuAD data set for our task : answer needs to be more less
+      * Other works are decided after selecting our task for ACL
+
 * 2016-12-22 / tam 
   * Plan for ACL
      * Method to propose: Answer Type Classification
