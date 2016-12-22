@@ -5,7 +5,7 @@
         * Replace question word with random answer to other questions of a type (who, where, when...) 
         * Replace question word by ner with minimal cos distance to all answers of the relevant type in training data
         * No replacement of question word (control)
-     * Major Relevant Experiment with Namgi helping:
+     * Major Relevant Experiment with help from Namgi:
         * Replace who with random answer to other who questions (normal embeddings) in wikiqa
         * Replace who by a misidentified ner "religious" which has minimal cos distance to all answers of who questions in training data  (normal embeddings) in wikiqa 
         * control exp using wikiqa 
