@@ -1,3 +1,28 @@
+* 2016-12-22 / tam 
+  * Plan for ACL
+     * Method to propose: Answer Type Classification
+     * Experiment Setups:
+        * Replace question word with random answer to other questions of a type (who, where, when...) 
+        * Replace question word by ner with minimal cos distance to all answers of the relevant type in training data
+        * No replacement of question word (control)
+     * Experiment done:
+        * Replace who with random answer to other who questions (normal embeddings) in wikiqa
+        * Replace who by a misidentified ner "religious" which has minimal cos distance to all answers of who questions in training data  (normal embeddings) in wikiqa 
+        * control exp using wikiqa 
+        * Check whether all person type ner in wiki form a cluster in wiki dependency-based embeddings
+     * Experiment to run:
+         * Repeat all experiment with at least "where" and "when" (if possible, "what")
+         * Repeat all experiment with stanford qa, insurance qa data (when trying doc classification with stanford qa, the accuracy is very high. So it may not boost performance any further. insuranceqa does not identify short answer. we can only reuse words for replacing question words in other data set (any good idea?))
+         * Repeat all experiment on dependency embedding 
+         * Repeat all experiment with full wiki embedding (instead of embedding generated from qa set only)
+         * Check the proportion of name entities among answers in wikiqa or stanford qa
+         * Check whether ner of a type (at least person, place) in wiki form a cluster in wiki dependency-based embeddings and normal embedding
+         * Change setting of the current implementation to meet performance claimed in original paper for insuranceqa 
+    
+
+
+         
+
 * 2016-12-15 / tam
   * Module Working on:
     * Answer Classification
