@@ -8,8 +8,20 @@
             * Train by replacing "who" by "jason", found to be closest to all answers in the training data , untrainable embedding:
                 * Top-1 Precision: 0.866667
                 * MRR: 0.911111
-   
-            * Train by keeping what, when, where, who questions in transformed data (random answers of other questions), untrainable embedding:
+ 
+      
+            * who questions, no replacement, trainable embedding:
+                * Top-1 Precision: 0.733333
+                * MRR: 0.801795
+           * who questions, no replacement, untrainable embedding:
+                * Top-1 Precision: 0.800000
+                * MRR: 0.875000
+
+           * when questions, no replacement, trainable embedding:
+                * Top-1 Precision: 0.545455
+                * MRR: 0.659091
+
+
 
 * 2016-12-22 / tam 
   * Plan for ACL
