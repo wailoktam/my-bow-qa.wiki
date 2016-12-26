@@ -19,6 +19,9 @@
            * Train by replacing "when" by "1994", found to be closest to all answers in the training data , untrainable embedding:
                  * Top-1 Precision: 0.454545
                  * MRR: 0.627273
+* Train by replacing "when" by "1994", found to be closest to all answers in the training data , trainable embedding:
+                 * Top-1 Precision: 0.636364
+                 * MRR: 0.765152
 
 
     
