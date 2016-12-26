@@ -22,8 +22,8 @@
                 * MRR: 0.765152    
             * where questions, no replacement, trainable embedding:     　　　　 
                 * Top-1 Precision: 0.352941        
-                * MRR: 0.593697        
- 　　　　　  * where questions, no replacement, untrainable embedding:     　　　　
+                * MRR: 0.593697
+            * where questions, no replacement, untrainable embedding:     　　　　
                 * Top-1 Precision: 0.588235    
                 * MRR: 0.719608          
 * 2016-12-22 / tam 
