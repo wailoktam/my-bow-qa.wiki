@@ -1,3 +1,12 @@
+* 2016-12-15 / tam
+  * Module Working on:
+    * Answer Classification
+        * Job done:
+            * Train by replacing "who" by "jason", found to be closest to all answers in the training data , untrainable embedding:
+                * Top-1 Precision: 0.800000 (value trainable normal embedding of the QA data: 0.5043)
+                * MRR: 0.883333 (value for trainable normal embedding of the QA data: 0.6689)   
+            * Train by keeping what, when, where, who questions in transformed data (random answers of other questions), untrainable embedding:
+
 * 2016-12-22 / tam 
   * Plan for ACL
      * Method to propose: Answer Type Classification
