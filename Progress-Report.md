@@ -7,7 +7,11 @@
                 * MRR: 0.883333 
             * Train by replacing "who" by "jason", found to be closest to all answers in the training data , untrainable embedding:
                 * Top-1 Precision: 0.866667
-                * MRR: 0.911111     
+                * MRR: 0.911111 
+ * Train by replacing "where" by "gettysburg", found to be closest to all answers in the training data , trainable embedding:
+                * Top-1 Precision: 0.470588
+                * MRR: 0.673529
+    
             * who questions, no replacement, trainable embedding:
                 * Top-1 Precision: 0.733333
                 * MRR: 0.801795
