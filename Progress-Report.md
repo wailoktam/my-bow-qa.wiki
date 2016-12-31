@@ -5,12 +5,12 @@
         * Job done:
              
            
-                      * Train by replacing "when" by "1994", found to be closest to all answers in the training data , untrainable embedding:
-                 * Top-1 Precision: 0.454545
-                 * MRR: 0.627273    
+           * Train by replacing "when" by "75th", found to be closest to all answers in the training data , untrainable embedding:
+                 * Top-1 Precision: 0    
+                 * MRR: 0.181785
            * Train by replacing "when" by "1994", found to be closest to all answers in the training data , trainable embedding:
-                 * Top-1 Precision: 0.636364
-                 * MRR: 0.765152
+                 * Top-1 Precision: 0    
+                 * MRR: 0.183970    
 
 
 
