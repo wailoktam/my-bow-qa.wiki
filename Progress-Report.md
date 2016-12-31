@@ -1,3 +1,30 @@
+
+* 2016-12-31 / tam
+  * Module Working on:
+    * Answer Classification
+        * Job done:
+             
+           
+                      * Train by replacing "when" by "1994", found to be closest to all answers in the training data , untrainable embedding:
+                 * Top-1 Precision: 0.454545
+                 * MRR: 0.627273    
+           * Train by replacing "when" by "1994", found to be closest to all answers in the training data , trainable embedding:
+                 * Top-1 Precision: 0.636364
+                 * MRR: 0.765152
+
+
+
+            * when questions, no replacement, trainable embedding:
+                                    Top-1 Precision: 0.125000
+MRR: 0.242230
+
+                * Top-1 Precision: 0.125                * MRR: 0.659091    
+            * when questions, no replacement, untrainable embedding:
+                * Top-1 Precision: 0.636364    
+                * MRR: 0.765152    
+        
+
+
 * 2016-12-27 / tam
   * Module Working on:
     * Answer Classification
