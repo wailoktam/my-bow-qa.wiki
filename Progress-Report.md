@@ -5,18 +5,19 @@
         * Job done:
              
            
-           * Train by replacing "when" by "75th", found to be closest to all answers in the training data , untrainable embedding:
-                 * Top-1 Precision: 0    
-                 * MRR: 0.181785
-           * Train by replacing "when" by "1994", found to be closest to all answers in the training data , trainable embedding:
-                 * Top-1 Precision: 0    
-                 * MRR: 0.183970    
+           * Train by replacing "who" by "tuba", found to be closest to all answers in the training data , untrainable embedding:
+                 * Top-1 Precision:     
+                 * MRR: 
+           * Train by replacing "who" by "tuba", found to be closest to all answers in the training data , trainable embedding:
+                 * Top-1 Precision:     
+                 * MRR:     
+
 
 
 
             * when questions, no replacement, trainable embedding:    
-                * Top-1 Precision: 0.125000    
-                * MRR: 0.242230    
+                * Top-1 Precision: 0.258004    
+                * MRR: 0.420086    
 
       
             * when questions, no replacement, untrainable embedding:    
