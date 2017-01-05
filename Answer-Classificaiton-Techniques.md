@@ -14,7 +14,7 @@
 
 ##   Training
 
-   For each type of question (who, where, when):    
+    For each type of question (who, where, when):        
     1. Train and Evaluate with the control data created for its type during step 4 of the preprocessing stage    
     2. Train and Evaluate with the experiment data created for its type during step 5 of the preprocessing stage    
 
