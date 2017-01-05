@@ -1,9 +1,9 @@
 # Technique 1:        
-##    Preprocessing    
+##    Preprocessing        
 
-    For each type of question (who, where, when):    
-    1. Get all nes of the appropriate type (person for who, location for where and time for when) from the whole corpus/training data    
-    2. For each ne, 
+    For each type of question (who, where, when):        
+    1. Get all nes of the appropriate type (person for who, location for where and time for when) from the whole corpus/training data        
+    2. For each ne:     
           1. loop over all question-answer pairs and do the following:    
               1. replace the question word of the appropriate type with it    
               2. calculate the cosine similarity between the question and its answer sentence    
