@@ -31,6 +31,7 @@
     5. Make an experiment data set by replacing the question word in questions in 4 by the ne in 3 (same as in technique 1)    
 
 ##   Training
+
    For each type of question (who, where, when):    
     1. Train and Evaluate with the control data created for its type during step 4 of the preprocessing stage (same as in technique 1)    
     2. Train and Evaluate with the experiment data created for its type during step 5 of the preprocessing stage (same as in technique 1)   
