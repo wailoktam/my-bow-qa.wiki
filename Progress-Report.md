@@ -14,10 +14,9 @@
 
 
 
-
-            * when questions, no replacement, trainable embedding:    
-                * Top-1 Precision: 0.258004    
-                * MRR: 0.420086    
+ * who questions, no replacement, trainable embedding:    
+                * Top-1 Precision: 0.570621
+* MRR: 0.685046  
 
       
             * when questions, no replacement, untrainable embedding:    
