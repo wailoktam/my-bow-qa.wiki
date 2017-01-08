@@ -9,8 +9,9 @@
                  * Top-1 Precision:     
                  * MRR: 
            * Train by replacing "who" by "tuba", found to be closest to all answers in the training data , trainable embedding:
-                 * Top-1 Precision:     
-                 * MRR:     
+                      Top-1 Precision: 0.634652
+MRR: 0.740331
+
 
 
 
