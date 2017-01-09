@@ -22,8 +22,9 @@ MRR: 0.740331
 
       
             * when questions, no replacement, untrainable embedding:    
-                * Top-1 Precision: 0.000000    
-                * MRR: 0.149682    
+                Top-1 Precision: 0.505650
+MRR: 0.631741
+
  
         
 
