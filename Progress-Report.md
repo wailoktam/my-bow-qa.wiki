@@ -1,3 +1,8 @@
+]Top-1 Precision: 0.363636
+MRR: 0.571212
+
+
+
 
 * 2017-1-12 / tam
   * Module Working on:
