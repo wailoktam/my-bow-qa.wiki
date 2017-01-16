@@ -32,24 +32,24 @@
     * Answer Classification
         * Job done:
              
-            * Train by replacing "who" by "jason", found to be closest to all answers in the training data , trainable embedding:
+            * Train by replacing "who" by "jason", found to make the question most similar to the answer after replacing who in the wikiqa training data , trainable embedding:
                 * Top-1 Precision: 0.800000 
                 * MRR: 0.883333 
-            * Train by replacing "who" by "jason", found to be closest to all answers in the training data , untrainable embedding:
+            * Train by replacing "who" by "jason", found to make the question most similar to the answer after replacing who in the wikiqa training data , untrainable embedding:
                 * Top-1 Precision: 0.866667
                 * MRR: 0.911111 
 
 
-            * Train by replacing "where" by "gettysburg", found to be closest to all answers in the training data , trainable embedding:
+            * Train by replacing "where" by "gettysburg", found to make the question most similar to the answer after replacing where in the wikiqa training data , trainable embedding:
                 * Top-1 Precision: 0.470588
                 * MRR: 0.673529
-           * Train by replacing "where" by "gettysburg", found to be closest to all answers in the training data , untrainable embedding:
+           * Train by replacing "where" by "gettysburg", found to make the question most similar to the answer after replacing where in the wikiqa training data , untrainable embedding:
                 * Top-1 Precision: 0.647059
                 *  MRR: 0.746148
-           * Train by replacing "when" by "1994", found to be closest to all answers in the training data , untrainable embedding:
+           * Train by replacing "when" by "1994", found to make the question most similar to the answer after replacing when in the wikiqa training data, untrainable embedding:
                  * Top-1 Precision: 0.454545
                  * MRR: 0.627273    
-           * Train by replacing "when" by "1994", found to be closest to all answers in the training data , trainable embedding:
+           * Train by replacing "when" by "1994", found to make the question most similar to the answer after replacing when in the wikiqa training data, trainable embedding:
                  * Top-1 Precision: 0.636364
                  * MRR: 0.765152
 
