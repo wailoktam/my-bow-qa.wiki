@@ -1,5 +1,13 @@
-]Top-1 Precision: 0.363636
-MRR: 0.571212
+* 2017-1-17 / tam
+  * Module Working on:
+    * Answer Classification
+       * Job done:
+          * Train by replacing "when" by "1147", found to be most similar to all answer to when questions in the wikiqa training data, untrainable embedding:
+           * Top-1 Precision: 0.636364
+           * MRR: 0.757576
+ * Train by replacing "when" by "1147", found to be most similar to all answer to when questions in the wikiqa training data, untrainable embedding:
+           * Top-1 Precision: 0.636364
+           * MRR: 0.744949
 
 
 
