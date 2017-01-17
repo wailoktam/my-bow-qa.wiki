@@ -9,6 +9,8 @@
            * Top-1 Precision: 0.636364
            * MRR: 0.744949
 
+Top-1 Precision: 0.470588
+MRR: 0.614216
 
 
 
@@ -25,16 +27,8 @@
                  * Top-1 Precision: 0.634652
                  *  MRR: 0.740331
 
-           * who questions, no replacement, trainable embedding:    
-                * Top-1 Precision: 0.570621
-                * MRR: 0.685046  
-      
-            * when questions, no replacement, untrainable embedding:    
-                * Top-1 Precision: 0.505650
-                * MRR: 0.631741   
-
-    *  To do:
-          * where questions and answers are not training properly, probably due to missing embedding.
+          *  To do:
+              * where questions and answers are not training properly, probably due to missing embedding.
 
  
         
