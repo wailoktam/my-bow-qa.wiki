@@ -29,6 +29,10 @@
             * Top-1 Precision: 0.600000
             * MRR: 0.756667
           * Train by replacing "who" by "sumner", found to be most similar to all answers to when questions in the wikiqa training data, trainable embedding:
+            * Top-1 Precision: 0.666667
+            * MRR: 0.796296
+
+
 
 * 2017-1-12 / namgi
   * Job Done
