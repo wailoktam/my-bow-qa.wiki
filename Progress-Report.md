@@ -1,3 +1,14 @@
+* 2017-1-18 / namgi
+  * Job Done
+    * treat unicode encoding problem
+      * re-make wikiQA/SQuAD data
+    * search ner term for 'who', 'when', 'where' with SQuAD, methodology 1
+      * it uses dependency embeddings, 300 dim
+      * 'what' is stopped, because other task which has more priority
+    * generate the ner for what question for both methods on WikiQA data
+  * To do 
+    * run https://github.com/Jeffyrao/pairwise-neural-network and see result
+
 * 2017-1-17 / tam
   * Module Working on:
     * Answer Classification
@@ -19,7 +30,18 @@
             * MRR: 0.756667
           * Train by replacing "who" by "sumner", found to be most similar to all answers to when questions in the wikiqa training data, trainable embedding:
 
-
+* 2017-1-12 / namgi
+  * Job Done
+    * search replace term for 'who', 'when', 'where', 'what' with SQuAD
+      * tuba, graphite, 75th, punic
+      * it uses normal embeddings by only SQuAD data
+      * with dependency embeddings, it takes time much, so it is stopped now
+      * it is methodology 2
+    * search ner term for 'who', 'when', 'where', 'what' with WikiQA, methodology 1
+      * it uses dependency embeddings, 300 dim
+  * To do 
+    * check parsing/pre-processing option for data-set
+    * do optional task with WikiQA
 
 * 2017-1-12 / tam
   * Module Working on:
@@ -37,9 +59,15 @@
           *  To do:
               * where questions and answers are not training properly, probably due to missing embedding.
 
- 
-        
-
+* 2016-12-27 / namgi
+  * Job Done
+    * making new SQuAD data set
+      * remake answer data to make it shorter as same as wikiQA
+    * Search replace term for 'when', 'where' with WikiQA
+      * 1994, gettysburg
+  * To do 
+    * do same task with SQuAD data    
+    * make 'what' class term list
 
 * 2016-12-27 / tam
   * Module Working on:
@@ -66,9 +94,6 @@
            * Train by replacing "when" by "1994", found to make the question most similar to the answer after replacing when in the wikiqa training data, trainable embedding:
                  * Top-1 Precision: 0.636364
                  * MRR: 0.765152
-
-
-    
             * who questions, no replacement, trainable embedding:
                 * Top-1 Precision: 0.733333
                 * MRR: 0.801795
