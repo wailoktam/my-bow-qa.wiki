@@ -3,20 +3,20 @@
     * Answer Classification
        * Job done:
           * Train by replacing "when" by "1147", found to be most similar to all answers to when questions in the wikiqa training data, untrainable embedding:
-           * Top-1 Precision: 0.636364
-           * MRR: 0.757576
+            * Top-1 Precision: 0.636364
+            * MRR: 0.757576
           * Train by replacing "when" by "1147", found to be most similar to all answers to when questions in the wikiqa training data, trainable embedding:
-           * Top-1 Precision: 0.636364
-           * MRR: 0.744949
+            * Top-1 Precision: 0.636364
+            * MRR: 0.744949
           * Train by replacing "where" by "schaumburg", found to be most similar to all answers to when questions in the wikiqa training data, untrainable embedding:
-           * Top-1 Precision: 0.411765
-           * MRR: 0.643791
+            * Top-1 Precision: 0.411765
+            * MRR: 0.643791
           * Train by replacing "where" by "schaumburg", found to be most similar to all answers to when questions in the wikiqa training data, trainable embedding:
-           * Top-1 Precision: 0.470588
-           * MRR: 0.614216
+            * Top-1 Precision: 0.470588
+            * MRR: 0.614216
           * Train by replacing "who" by "sumner", found to be most similar to all answers to when questions in the wikiqa training data, untrainable embedding:
-           * Top-1 Precision: 0.600000
-           * MRR: 0.756667
+            * Top-1 Precision: 0.600000
+            * MRR: 0.756667
           * Train by replacing "who" by "sumner", found to be most similar to all answers to when questions in the wikiqa training data, trainable embedding:
 
 
