@@ -119,12 +119,10 @@
             * what questions, no replacement, trainable embedding: (1290)     　　　　 
                  * Top-1 Precision: 0.458333
                  * MRR: 0.620283
-                
+              
             * what questions, no replacement, untrainable embedding: (1290) 
-               
-      　　　　
-               
-
+                 * Top-1 Precision: 0.388889
+                 * MRR: 0.566612
       
 * 2016-12-22 / tam 
   * Plan for ACL
