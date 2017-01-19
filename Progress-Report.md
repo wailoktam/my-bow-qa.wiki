@@ -117,11 +117,13 @@
                 * Top-1 Precision: 0.588235    
                 * MRR: 0.719608    
             * what questions, no replacement, trainable embedding: (1290)     　　　　 
-                * Top-1 Precision:         
-                * MRR: 
-            * what questions, no replacement, untrainable embedding: (1290)     　　　　
-                * Top-1 Precision:     
-                * MRR:    
+                 * Top-1 Precision: 0.458333
+                 * MRR: 0.620283
+                
+            * what questions, no replacement, untrainable embedding: (1290) 
+               
+      　　　　
+               
 
       
 * 2016-12-22 / tam 
