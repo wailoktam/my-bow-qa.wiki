@@ -31,6 +31,14 @@
           * Train by replacing "who" by "sumner", found to be most similar to all answers to when questions in the wikiqa training data, trainable embedding:
             * Top-1 Precision: 0.666667
             * MRR: 0.796296
+         * Train by replacing "what" by "micorstate", found to make the question most similar to the answer after replacing what in the wikiqa training data , untrainable embedding:
+           * Top-1 Precision: 0.388889
+           *  MRR: 0.567797
+        * Train by replacing "what" by "micorstate", found to make the question most similar to the answer after    replacing what in the wikiqa training data , trainable embedding:
+Top-1 Precision: 0.375000
+MRR: 0.551686
+
+
 
 
 
@@ -56,7 +64,8 @@
                  * Top-1 Precision: 0.532015
                  *   MRR: 0.665529
  
-           * Train by replacing "who" by "tuba", found to be closest to all answers in the squad training data , trainable embedding:
+           * Train by replacing "who" by "tuba", found to be closest to all answers in t * Top-1 Precision: 0.666667
+            * MRR: 0.796296he squad training data , trainable embedding:
                  * Top-1 Precision: 0.634652
                  *  MRR: 0.740331
 
@@ -110,7 +119,8 @@
             * when questions, no replacement, untrainable embedding:
                 * Top-1 Precision: 0.636364    
                 * MRR: 0.765152    
-            * where questions, no replacement, trainable embedding:     　　　　 
+            * where questions, no replacement, trainable embedding:     　　　　  * Top-1 Precision: 0.666667
+            * MRR: 0.796296
                 * Top-1 Precision: 0.352941        
                 * MRR: 0.593697
             * where questions, no replacement, untrainable embedding:     　　　　
