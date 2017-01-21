@@ -41,6 +41,9 @@ MRR: 0.551686
 * Train by replacing "what" by "", found to make the question most similar to the answer after replacing what in the wikiqa training data , untrainable embedding:
 * Top-1 Precision: 0.416667
 * MRR: 0.597405
+
+ * other questions, no replacement, untrainable embedding: (670) 
+                 * Top-1 Precision:                  * MRR: 
           
         * Train by replacing "what" by "", found to make the question most similar to the answer after    replacing what in the wikiqa training data , trainable embedding:
             * Top-1 Precision: 0.458333
