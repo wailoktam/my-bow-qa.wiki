@@ -46,7 +46,9 @@ MRR: 0.551686
              * Top-1 Precision: 0.492063
 * MRR: 0.644679
  * all questions, no replacement, trainable embedding: (2733) 
-             
+           *  Top-1 Precision: 0.500000
+* MRR: 0.647911
+
  * other questions, no replacement, untrainable embedding: (670) 
                  * Top-1 Precision:                  * MRR: 
           
