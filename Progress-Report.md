@@ -42,6 +42,10 @@ MRR: 0.551686
 * Top-1 Precision: 0.416667
 * MRR: 0.597405
 
+ * Train by replacing "what" by "", found to make the question most similar to the answer after    replacing what in the wikiqa training data , trainable embedding:
+            * Top-1 Precision: 0.458333
+            * MRR: 0.626596
+
  * all questions, no replacement, untrainable embedding: (2733) 
              * Top-1 Precision: 0.492063
 * MRR: 0.644679
@@ -49,12 +53,12 @@ MRR: 0.551686
            *  Top-1 Precision: 0.500000
 * MRR: 0.647911
 
- * other questions, no replacement, untrainable embedding: (670) 
-                 * Top-1 Precision:                  * MRR: 
+ * other questions, no replacement, trainable embedding: (670) 
+                Top-1 Precision: 0.272727
+MRR: 0.413537
+
           
-        * Train by replacing "what" by "", found to make the question most similar to the answer after    replacing what in the wikiqa training data , trainable embedding:
-            * Top-1 Precision: 0.458333
-            * MRR: 0.626596
+       
 
 
 
