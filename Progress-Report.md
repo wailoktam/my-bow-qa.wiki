@@ -13,13 +13,13 @@
   * Module Working on:
     * Answer Classification
        * Job done:
-          * Train by replacing "when" by "1147", found to be most similar to all answers to when questions in the wikiqa training data, untrainable embedding:
+          * Train by replacing "when" by "1147", found to be most similar to all answers to when questions in the wikiqa training data, untrainable embedding (264):
             * Top-1 Precision: 0.636364
             * MRR: 0.757576
           * Train by replacing "when" by "1147", found to be most similar to all answers to when questions in the wikiqa training data, trainable embedding:
             * Top-1 Precision: 0.636364
             * MRR: 0.744949
-          * Train by replacing "where" by "schaumburg", found to be most similar to all answers to when questions in the wikiqa training data, untrainable embedding:
+          * Train by replacing "where" by "schaumburg", found to be most similar to all answers to when questions in the wikiqa training data, untrainable embedding (224):
             * Top-1 Precision: 0.411765
             * MRR: 0.643791
           * Train by replacing "where" by "schaumburg", found to be most similar to all answers to when questions in the wikiqa training data, trainable embedding:
