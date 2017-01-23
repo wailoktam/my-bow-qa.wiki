@@ -19,16 +19,16 @@
           * Train by replacing "when" by "1147", found to be most similar to all answers to when questions in the wikiqa training data, trainable embedding:
             * Top-1 Precision: 0.636364
             * MRR: 0.744949
-          * Train by replacing "where" by "schaumburg", found to be most similar to all answers to when questions in the wikiqa training data, untrainable embedding (224):
+          * Train by replacing "where" by "schaumburg", found to be most similar to all answers to where questions in the wikiqa training data, untrainable embedding (224):
             * Top-1 Precision: 0.411765
             * MRR: 0.643791
-          * Train by replacing "where" by "schaumburg", found to be most similar to all answers to when questions in the wikiqa training data, trainable embedding:
+          * Train by replacing "where" by "schaumburg", found to be most similar to all answers to where questions in the wikiqa training data, trainable embedding:
             * Top-1 Precision: 0.470588
             * MRR: 0.614216
-          * Train by replacing "who" by "sumner", found to be most similar to all answers to when questions in the wikiqa training data, untrainable embedding (285):
+          * Train by replacing "who" by "sumner", found to be most similar to all answers to who questions in the wikiqa training data, untrainable embedding (285):
             * Top-1 Precision: 0.600000
             * MRR: 0.756667
-          * Train by replacing "who" by "sumner", found to be most similar to all answers to when questions in the wikiqa training data, trainable embedding:
+          * Train by replacing "who" by "sumner", found to be most similar to all answers to who questions in the wikiqa training data, trainable embedding:
             * Top-1 Precision: 0.666667
             * MRR: 0.796296
          * Train by replacing "what" by "micorstate", found to make the question most similar to the answer after replacing what in the wikiqa training data , untrainable embedding:
@@ -38,11 +38,11 @@
 Top-1 Precision: 0.375000
 MRR: 0.551686
 
-* Train by replacing "what" by "", found to make the question most similar to the answer after replacing what in the wikiqa training data , untrainable embedding:
+* Train by replacing "what" by "thioredoxin", found to make the question most similar to the answer after replacing what in the wikiqa training data , untrainable embedding:
 * Top-1 Precision: 0.416667
 * MRR: 0.597405
 
- * Train by replacing "what" by "", found to make the question most similar to the answer after    replacing what in the wikiqa training data , trainable embedding:
+ * Train by replacing "what" by "thioredoxin", found to make the question most similar to the answer after    replacing what in the wikiqa training data , trainable embedding:
             * Top-1 Precision: 0.458333
             * MRR: 0.626596
 
@@ -144,8 +144,9 @@ MRR: 0.551686
             * when questions, no replacement, untrainable embedding:
                 * Top-1 Precision: 0.636364    
                 * MRR: 0.765152    
-            * where questions, no replacement, trainable embedding:     　　　　  * Top-1 Precision: 0.666667
-            * MRR: 0.796296
+            * where questions, no replacement, trainable embedding:
+     　　　　  * Top-1 Precision: 0.666667
+             * MRR: 0.796296
                 * Top-1 Precision: 0.352941        
                 * MRR: 0.593697
             * where questions, no replacement, untrainable embedding:     　　　　
