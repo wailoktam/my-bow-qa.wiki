@@ -54,8 +54,11 @@ MRR: 0.551686
 * MRR: 0.647911
 
  * other questions, no replacement, trainable embedding: (670) 
-                Top-1 Precision: 0.272727
-MRR: 0.413537
+              * Top-1 Precision: 0.272727
+              * MRR: 0.413537
+ * other questions, no replacement, trainable embedding: (670) 
+              * Top-1 Precision: 0.272727
+              * MRR: 0.411328
 
           
        
