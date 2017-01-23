@@ -145,8 +145,7 @@ MRR: 0.551686
                 * Top-1 Precision: 0.636364    
                 * MRR: 0.765152    
             * where questions, no replacement, trainable embedding:
-     　　　　  * Top-1 Precision: 0.666667
-             * MRR: 0.796296
+     　　　　  
                 * Top-1 Precision: 0.352941        
                 * MRR: 0.593697
             * where questions, no replacement, untrainable embedding:     　　　　
