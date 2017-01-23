@@ -25,7 +25,7 @@
           * Train by replacing "where" by "schaumburg", found to be most similar to all answers to when questions in the wikiqa training data, trainable embedding:
             * Top-1 Precision: 0.470588
             * MRR: 0.614216
-          * Train by replacing "who" by "sumner", found to be most similar to all answers to when questions in the wikiqa training data, untrainable embedding:
+          * Train by replacing "who" by "sumner", found to be most similar to all answers to when questions in the wikiqa training data, untrainable embedding (285):
             * Top-1 Precision: 0.600000
             * MRR: 0.756667
           * Train by replacing "who" by "sumner", found to be most similar to all answers to when questions in the wikiqa training data, trainable embedding:
