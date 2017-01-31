@@ -1,9 +1,9 @@
 * 2017-1-31 / namgi
   * Job Done
     * pairwise/wikiQA/original
-      * 'who' : test map score: 0.7138, mrr score: 0.7084
-      * 'when' : test map score: 0.6183, mrr score: 0.6157
-      * 'where' : test map score: 0.6027, mrr score: 0.6126
+      * who : test map score: 0.7138, mrr score: 0.7084
+      * when : test map score: 0.6183, mrr score: 0.6157
+      * where : test map score: 0.6027, mrr score: 0.6126
     * pairwise/wikiQA/method 2/dependency embeddings
       * who -> jason : test map score: 0.7486, mrr score: 0.7431
       * when -> 1994 : test map score: 0.5765, mrr score: 0.5738
