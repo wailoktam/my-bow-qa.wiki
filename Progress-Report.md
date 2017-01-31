@@ -1,6 +1,6 @@
 * 2017-1-31 / namgi
   * Job Done
-    * pairwise/wikiQA/original
+    * pairwise/wikiQA/original/dependency embeddings
       * who : test map score: 0.7138, mrr score: 0.7084
       * when : test map score: 0.6183, mrr score: 0.6157
       * where : test map score: 0.6027, mrr score: 0.6126
