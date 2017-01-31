@@ -1,3 +1,30 @@
+* 2017-1-31 / tam
+  * Job Done
+    * all trec qa on tan 2015 (dev result): 
+       * Top-1 Precision: 0.692308
+       *  MRR: 0.794964
+       *  Length: 78.000000
+       * Top-1 Precision (who): 0.818182
+       * Length (who): 11.000000
+       * Top-1 Precision (where): 0.888889
+       * Length (where): 9.000000
+       * Top-1 Precision (when): 0.692308
+       * Length (when): 13.000000
+    * all trec qa on tan 2015 (test result): 
+       * Top-1 Precision: 0.730337
+       * MRR: 0.824958
+       * Length: 89.000000
+       * Top-1 Precision (who): 0.375000
+       * Length (who): 8.000000
+       * Top-1 Precision (where): 0.909091
+       * Length (where): 11.000000
+       * Top-1 Precision (when): 0.578947
+       * Length (when): 19.000000
+
+
+
+
+
 * 2017-1-18 / namgi
   * Job Done
     * treat unicode encoding problem
