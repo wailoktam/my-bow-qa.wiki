@@ -1,10 +1,10 @@
 * 2017-1-31 / namgi
   * Job Done
-    * pairwise/wikiQA/original/dependency embeddings
+    * pairwise/wikiQA/original/glove embeddings
       * who : test map score: 0.7138, mrr score: 0.7084
       * when : test map score: 0.6183, mrr score: 0.6157
       * where : test map score: 0.6027, mrr score: 0.6126
-    * pairwise/wikiQA/method 2/dependency embeddings
+    * pairwise/wikiQA/method 2/wikiQA embeddings
       * who -> jason : test map score: 0.7486, mrr score: 0.7431
       * when -> 1994 : test map score: 0.5765, mrr score: 0.5738
       * where -> gettysburg : test map score: 0.6269, mrr score: 0.6216
@@ -25,9 +25,11 @@
       * when -> 1947-1956 : test map score: 0.8382, mrr score: 0.9211
       * where -> fussen : test map score: 0.8659, mrr score: 0.8636
     * search ner term for 'who', 'when', 'where' with SQuAD, methodology 2, glove embeddings
+    * make [experiResult.csv](qa/data/result/experiResult.csv) with my works
   * To do 
     * run pairwise with SQuAD
     * revise pairwise to print top-1 pre/mrr of who/where/when data in all combined data
+    * update experiResult
 
 
 * 2017-1-31 / tam
