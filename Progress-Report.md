@@ -1,3 +1,35 @@
+* 2017-1-18 / namgi
+  * Job Done
+    * pairwise/wikiQA/original
+      * 'who' : test map score: 0.7138, mrr score: 0.7084
+      * 'when' : test map score: 0.6183, mrr score: 0.6157
+      * 'where' : test map score: 0.6027, mrr score: 0.6126
+    * pairwise/wikiQA/method 2/dependency embeddings
+      * who -> jason : test map score: 0.7486, mrr score: 0.7431
+      * when -> 1994 : test map score: 0.5765, mrr score: 0.5738
+      * where -> gettysburg : test map score: 0.6269, mrr score: 0.6216
+    * pairwise/wikiQA/method 2/glove embeddings
+      * who -> william : test map score: 0.7074, mrr score: 0.7017
+      * when -> 1923 : test map score: 0.6679, mrr score: 0.6641
+      * where -> florida : test map score: 0.6083, mrr score: 0.6156
+    * pairwise/wikiQA/metho 1/glove embeddings
+      * who -> david : test map score: 0.7069, mrr score: 0.7013
+      * when -> 1975 : test map score: 0.5930, mrr score: 0.5893
+      * where -> jamaica : test map score: 0.5928, mrr score: 0.6001
+    * pairwise/trecQA/original
+      * who : test map score: 0.7071, mrr score: 0.7750
+      * when : test map score: 0.8050, mrr score: 0.8947
+      * where : test map score: 0.8692, mrr score: 0.8939
+    * pairwise/trecQA/method 2/glove embeddings
+      * who -> stenn : test map score: 0.7086, mrr score: 0.7812
+      * when -> 1947-1956 : test map score: 0.8382, mrr score: 0.9211
+      * where -> fussen : test map score: 0.8659, mrr score: 0.8636
+    * search ner term for 'who', 'when', 'where' with SQuAD, methodology 2, glove embeddings
+  * To do 
+    * run pairwise with SQuAD
+    * revise pairwise to print top-1 pre/mrr of who/where/when data in all combined data
+
+
 * 2017-1-31 / tam
   * Job Done
     * trec qa who only on tan 2015 (dev result): 
