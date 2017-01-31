@@ -25,7 +25,7 @@
       * when -> 1947-1956 : test map score: 0.8382, mrr score: 0.9211
       * where -> fussen : test map score: 0.8659, mrr score: 0.8636
     * search ner term for 'who', 'when', 'where' with SQuAD, methodology 2, glove embeddings
-    * make [experiResult.csv](qa/data/result/experiResult.csv) with my works
+    * make [experiResult.csv](https://github.com/mynlp/qa/blob/master/data/result/experiResult.csv) with my works
   * To do 
     * run pairwise with SQuAD
     * revise pairwise to print top-1 pre/mrr of who/where/when data in all combined data
