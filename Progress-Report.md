@@ -40,7 +40,22 @@
        * Top-1 Precision: 0.5
        *  MRR: 0.6292
        *  Length: 8
-  
+   * 2017-1-31 / tam
+  * Job Done
+    * trec qa who only on tan 2015 (dev result): 
+       * Top-1 Precision: 0.9091
+       * MRR: 0.9318
+       * Length: 11
+    * trec qa who only on tan 2015 (test result): 
+       * Top-1 Precision: 0.5
+       *  MRR: 0.6292
+       *  Length: 8
+    *  trec qa who -> stenn on tan 2015 (dev result):
+        * Top-1 Precision: 0.909091
+        * MRR: 0.931818
+    *  trec qa who -> stenn on tan 2015 (test result):
+        *  Top-1 Precision: 0.500000
+        * MRR: 0.675595  
  
       
     * all trec qa on tan 2015 (dev result): 
