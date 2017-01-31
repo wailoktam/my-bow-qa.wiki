@@ -1,4 +1,4 @@
-* 2017-1-18 / namgi
+* 2017-1-31 / namgi
   * Job Done
     * pairwise/wikiQA/original
       * 'who' : test map score: 0.7138, mrr score: 0.7084
@@ -12,7 +12,7 @@
       * who -> william : test map score: 0.7074, mrr score: 0.7017
       * when -> 1923 : test map score: 0.6679, mrr score: 0.6641
       * where -> florida : test map score: 0.6083, mrr score: 0.6156
-    * pairwise/wikiQA/metho 1/glove embeddings
+    * pairwise/wikiQA/method 1/glove embeddings
       * who -> david : test map score: 0.7069, mrr score: 0.7013
       * when -> 1975 : test map score: 0.5930, mrr score: 0.5893
       * where -> jamaica : test map score: 0.5928, mrr score: 0.6001
