@@ -42,6 +42,16 @@
        * Top-1 Precision: 0.818182
        * MRR: 0.893939
        * Length: 11.000000
+    * trec qa where -> fussen on tan 2015 (dev result): 
+       * Top-1 Precision: 0.888889
+       *  MRR: 0.911111
+       * Length: 9.000000
+    * trec qa where -> fussen on tan 2015 (test result): 
+       * Top-1 Precision: 0.909091
+       * MRR: 0.922078
+       * Length: 11.000000
+
+
 
 
 
