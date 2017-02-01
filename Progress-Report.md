@@ -34,6 +34,15 @@
 
 * 2017-1-31 / tam
   * Job Done
+     * trec qa when -> 1947-1956 on tan 2015 (dev result):
+         * Top-1 Precision: 0.846154
+         * MRR: 0.903846
+      * trec qa when -> 1947-1956 on tan 2015 (test result):
+         * Top-1 Precision: 0.684211
+         * MRR: 0.828947
+
+
+
      * trec qa where only on tan 2015 (dev result): 
        * Top-1 Precision: 0.777778
        * MRR: 0.888889
