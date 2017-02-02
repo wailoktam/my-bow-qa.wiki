@@ -29,11 +29,26 @@
   * To do 
     * run pairwise with SQuAD
     * revise pairwise to print top-1 pre/mrr of who/where/when data in all combined data
-    * update experiResult
+    * update experiResuTop-1 Precision: 0.727273
+Length: 11.000000
+MRR: 0.848485
+lt
 
 
 * 2017-1-31 / tam
   * Job Done
+        * wiki qa where only on tan 2015 (dev result): 
+            * Top-1 Precision: 0.727273
+            * Length: 11.000000
+            *  MRR: 0.848485
+
+    * wiki qa where only on tan 2015 (test result): 
+           * Top-1 Precision: 0.250000
+           *  Length: 16.000000
+           *  MRR: 0.513021
+
+
+
      * trec qa when -> 1947-1956 on tan 2015 (dev result):
          * Top-1 Precision: 0.846154
          * MRR: 0.903846
