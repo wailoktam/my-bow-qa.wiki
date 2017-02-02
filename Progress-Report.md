@@ -37,16 +37,23 @@ lt
 
 * 2017-1-31 / tam
   * Job Done
-        * wiki qa where only on tan 2015 (dev result): 
+        * wiki qa when only on tan 2015 (dev result): 
             * Top-1 Precision: 0.727273
             * Length: 11.000000
             *  MRR: 0.848485
 
-    * wiki qa where only on tan 2015 (test result): 
+    * wiki qa when only on tan 2015 (test result): 
            * Top-1 Precision: 0.250000
            *  Length: 16.000000
            *  MRR: 0.513021
+    *  wiki qa when -> 1923 on tan 2015 (dev result): 
+          * Top-1 Precision: 0.636364
+          * MRR: 0.790909
 
+    * wiki qa when -> 1923 on tan 2015 (test result): 
+         * Top-1 Precision: 0.500000
+         * MRR: 0.607492
+ 
 
 
      * trec qa when -> 1947-1956 on tan 2015 (dev result):
