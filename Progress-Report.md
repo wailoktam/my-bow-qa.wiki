@@ -64,6 +64,12 @@ lt
         * Top-1 Precision: 0.5
         * Length: 34.000000
         *  MRR: 0.6846
+* wiki qa who -> William on tan 2015 (dev result):
+* Top-1 Precision: 0.733333
+MRR: 0.817778
+* wiki qa who -> william on tan 2015 (test result):
+* Top-1 Precision: 0.500000
+* MRR: 0.691993
 
 
      * trec qa when -> 1947-1956 on tan 2015 (dev result):
