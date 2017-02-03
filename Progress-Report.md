@@ -53,6 +53,9 @@ lt
     * wiki qa when -> 1923 on tan 2015 (test result): 
          * Top-1 Precision: 0.500000
          * MRR: 0.607492
+
+
+
 * wiki qa who only on tan 2015 (dev result):
          * Top-1 Precision: 0.666667
          * Length: 15.000000
