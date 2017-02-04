@@ -32,7 +32,7 @@
     * update experiResuTop-1 Precision: 0.727273
 Length: 11.000000
 MRR: 0.848485
-lt
+
 
 
 * 2017-1-31 / tam
@@ -70,6 +70,23 @@ MRR: 0.817778
 * wiki qa who -> william on tan 2015 (test result):
 * Top-1 Precision: 0.500000
 * MRR: 0.691993
+* wiki qa where only on tan 2015 (dev result):
+Top-1 Precision: 0.705882
+Length: 17.000000
+MRR: 0.818627
+Top-1 Precision (where): 0.705882
+Length (where): 17.000000
+* wiki qa where only on tan 2015 (test result):
+Top-1 Precision: 0.500000
+Length: 22.000000
+MRR: 0.691919
+Top-1 Precision (where): 0.500000
+Length (where): 22.000000
+* wiki qa where only on tan 2015 (dev result):
+
+* wiki qa where only on tan 2015 (test result):
+
+
 
 
      * trec qa when -> 1947-1956 on tan 2015 (dev result):
