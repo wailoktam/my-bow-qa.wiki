@@ -72,6 +72,16 @@ MRR: 0.848485
       * wiki qa who -> william on tan 2015 (test result):
          * Top-1 Precision: 0.500000
          * MRR: 0.691993
+      * wiki qa who -> david on tan 2015 (dev result):
+         * Top-1 Precision: 0.733333
+         * MRR: 0.810317
+     * wiki qa who -> david on tan 2015 (test result):
+         * Top-1 Precision: 0.676471
+         * MRR: 0.783123
+
+
+
+
       * wiki qa where only on tan 2015 (dev result):
          * Top-1 Precision: 0.705882
          * Length: 17.000000
