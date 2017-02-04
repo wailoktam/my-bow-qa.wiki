@@ -38,61 +38,54 @@ MRR: 0.848485
 * 2017-1-31 / tam
   * Job Done
         * wiki qa when only on tan 2015 (dev result): 
-*             Top-1 Precision: 0.818182
-* Length: 11.000000
-* MRR: 0.886364
-* Top-1 Precision (when): 0.818182
-* Length (when): 11.000000
+            *  Top-1 Precision: 0.818182
+            * Length: 11.000000
+            * MRR: 0.886364
+        * wiki qa when only on tan 2015 (test result): 
+            * Top-1 Precision: 0.562500
+            * Length: 16.000000
+            * MRR: 0.680804
+        * wiki qa when -> 1923 on tan 2015 (dev result): 
+            * Top-1 Precision: 0.636364
+            * MRR: 0.780303
+        * wiki qa when -> 1923 on tan 2015 (test result): 
+            * Top-1 Precision: 0.562500
+            * MRR: 0.686932
+        * wiki qa when -> 1975 on tan 2015 (dev result): 
+            * Top-1 Precision: 0.818182
+            * MRR: 0.859091
 
-    * wiki qa when only on tan 2015 (test result): 
-Top-1 Precision: 0.562500
-Length: 16.000000
-MRR: 0.680804
-Top-1 Precision (when): 0.562500
-Length (when): 16.000000  
- * wiki qa when only on tan 2015 (dev result): 
-* Top-1 Precision: 0.636364
-* MRR: 0.780303
-
-
-           
-    * wiki qa when -> 1923 on tan 2015 (test result): 
-*Top-1 Precision: 0.562500
-* MRR: 0.686932
-
-
-       * wiki qa who only on tan 2015 (dev result):
+        * wiki qa when -> 1975 on tan 2015 (test result): 
+           * Top-1 Precision: 0.562500
+           * MRR: 0.673958
+* wiki qa who only on tan 2015 (dev result):
          * Top-1 Precision: 0.4
          * Length: 15.000000
          * MRR: 0.6433
-* wiki qa who only on tan 2015 (test result):
-        * Top-1 Precision: 0.5
-        * Length: 34.000000
-        *  MRR: 0.6846
-* wiki qa who -> William on tan 2015 (dev result):
-* Top-1 Precision: 0.733333
-MRR: 0.817778
-* wiki qa who -> william on tan 2015 (test result):
-* Top-1 Precision: 0.500000
-* MRR: 0.691993
-* wiki qa where only on tan 2015 (dev result):
-Top-1 Precision: 0.705882
-Length: 17.000000
-MRR: 0.818627
-Top-1 Precision (where): 0.705882
-Length (where): 17.000000
-* wiki qa where only on tan 2015 (test result):
-Top-1 Precision: 0.500000
-Length: 22.000000
-MRR: 0.691919
-Top-1 Precision (where): 0.500000
-Length (where): 22.000000
-* wiki qa where -> florida on tan 2015 (dev result):
-* Top-1 Precision: 0.705882
-* MRR: 0.813725
-* wiki qa where -> florida on tan 2015 (test result):
-* Top-1 Precision: 0.681818
-* MRR: 0.768905
+       * wiki qa who only on tan 2015 (test result):
+         * Top-1 Precision: 0.5
+         * Length: 34.000000
+         *  MRR: 0.6846
+      * wiki qa who -> William on tan 2015 (dev result):
+         * Top-1 Precision: 0.733333
+         * MRR: 0.817778
+      * wiki qa who -> william on tan 2015 (test result):
+         * Top-1 Precision: 0.500000
+         * MRR: 0.691993
+      * wiki qa where only on tan 2015 (dev result):
+         * Top-1 Precision: 0.705882
+         * Length: 17.000000
+         * MRR: 0.818627
+      * wiki qa where only on tan 2015 (test result):
+         * Top-1 Precision: 0.500000
+         * Length: 22.000000
+         * MRR: 0.691919
+      * wiki qa where -> florida on tan 2015 (dev result):
+         * Top-1 Precision: 0.705882
+         * MRR: 0.813725
+       * wiki qa where -> florida on tan 2015 (test result):
+         * Top-1 Precision: 0.681818
+         * MRR: 0.768905
 
 
 
