@@ -58,10 +58,10 @@ MRR: 0.848485
         * wiki qa when -> 1975 on tan 2015 (test result): 
            * Top-1 Precision: 0.562500
            * MRR: 0.673958
-* wiki qa who only on tan 2015 (dev result):
-         * Top-1 Precision: 0.4
-         * Length: 15.000000
-         * MRR: 0.6433
+         * wiki qa who only on tan 2015 (dev result):
+             * Top-1 Precision: 0.4
+             * Length: 15.000000
+             * MRR: 0.6433
        * wiki qa who only on tan 2015 (test result):
          * Top-1 Precision: 0.5
          * Length: 34.000000
@@ -86,7 +86,12 @@ MRR: 0.848485
        * wiki qa where -> florida on tan 2015 (test result):
          * Top-1 Precision: 0.681818
          * MRR: 0.768905
-
+       * wiki qa where -> jamaica on tan 2015 (dev result):
+         * Top-1 Precision: 0.647059
+         * MRR: 0.779412
+       * wiki qa where -> jamaica on tan 2015 (test result):
+         * Top-1 Precision: 0.681818
+         * MRR: 0.766123
 
 
 
