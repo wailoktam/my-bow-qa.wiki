@@ -115,7 +115,7 @@ MRR: 0.848485
 * MRR (oth): 0.618434
 *Length (other): 83.000000
 * all wiki qa on tan 2015 (test result): 
-Top-1 Precision: 0.465021
+* Top-1 Precision: 0.465021
 Length: 243.000000
 MRR: 0.636479
 MRR (who): 0.703654
