@@ -102,6 +102,30 @@ MRR: 0.848485
        * wiki qa where -> jamaica on tan 2015 (test result):
          * Top-1 Precision: 0.681818
          * MRR: 0.766123
+  * all wiki qa on tan 2015 (dev result): 
+* Top-1 Precision: 0.460317
+* Length: 126.000000
+* MRR: 0.628810
+* MRR (who): 0.626667
+* Length (who): 15.000000
+* MRR (where): 0.676471
+* Length (where): 17.000000
+* MRR (when): 0.636364
+* Length (when): 11.000000
+* MRR (oth): 0.618434
+*Length (other): 83.000000
+* all wiki qa on tan 2015 (test result): 
+Top-1 Precision: 0.465021
+Length: 243.000000
+MRR: 0.636479
+MRR (who): 0.703654
+Length (who): 34.000000
+MRR (where): 0.475812
+Length (where): 22.000000
+MRR (when): 0.645312
+Length (when): 16.000000
+MRR (oth): 0.642967
+Length (other): 171.000000
 
 
 
