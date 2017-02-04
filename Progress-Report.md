@@ -38,24 +38,30 @@ MRR: 0.848485
 * 2017-1-31 / tam
   * Job Done
         * wiki qa when only on tan 2015 (dev result): 
-            * Top-1 Precision: 0.727273
-            * Length: 11.000000
-            *  MRR: 0.848485
+*             Top-1 Precision: 0.818182
+* Length: 11.000000
+* MRR: 0.886364
+* Top-1 Precision (when): 0.818182
+* Length (when): 11.000000
+
     * wiki qa when only on tan 2015 (test result): 
-           * Top-1 Precision: 0.250000
-           *  Length: 16.000000
-           *  MRR: 0.513021
-    *  wiki qa when -> 1923 on tan 2015 (dev result): 
-          * Top-1 Precision: 0.636364
-          * MRR: 0.790909
+Top-1 Precision: 0.562500
+Length: 16.000000
+MRR: 0.680804
+Top-1 Precision (when): 0.562500
+Length (when): 16.000000  
+ * wiki qa when only on tan 2015 (dev result): 
+* Top-1 Precision: 0.636364
+* MRR: 0.780303
 
+
+           
     * wiki qa when -> 1923 on tan 2015 (test result): 
-         * Top-1 Precision: 0.500000
-         * MRR: 0.607492
+*Top-1 Precision: 0.562500
+* MRR: 0.686932
 
 
-
-* wiki qa who only on tan 2015 (dev result):
+       * wiki qa who only on tan 2015 (dev result):
          * Top-1 Precision: 0.4
          * Length: 15.000000
          * MRR: 0.6433
