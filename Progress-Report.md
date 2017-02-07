@@ -180,11 +180,11 @@ Top-1 Precision: 0.846154
        *  MRR: 0.6292
        *  Length: 8
     *  trec qa who -> stenn on tan 2015 (dev result):
-        * Top-1 Precision: 0.909091
-        * MRR: 0.931818
+        * Top-1 Precision: 0.9091
+        * MRR: 0.9205
     *  trec qa who -> stenn on tan 2015 (test result):
-        *  Top-1 Precision: 0.500000
-        * MRR: 0.675595  
+        *  Top-1 Precision: 0.625
+        * MRR: 0.7343  
  
       
     * all trec qa on tan 2015 (dev result): 
