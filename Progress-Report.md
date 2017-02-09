@@ -29,9 +29,7 @@
   * To do 
     * run pairwise with SQuAD
     * revise pairwise to print top-1 pre/mrr of who/where/when data in all combined data
-    * update experiResuTop-1 Precision: 0.727273
-Length: 11.000000
-MRR: 0.848485
+    * update experiResuTop-1 
 
 
 
@@ -58,112 +56,104 @@ MRR: 0.848485
         * wiki qa when -> 1975 on tan 2015 (test result): 
            * Top-1 Precision: 0.562500
            * MRR: 0.673958
-         * wiki qa who only on tan 2015 (dev result):
-             * Top-1 Precision: 0.4
-             * Length: 15.000000
-             * MRR: 0.6433
-       * wiki qa who only on tan 2015 (test result):
-         * Top-1 Precision: 0.5
-         * Length: 34.000000
-         *  MRR: 0.6846
-      * wiki qa who -> William on tan 2015 (dev result):
-         * Top-1 Precision: 0.733333
-         * MRR: 0.817778
-      * wiki qa who -> william on tan 2015 (test result):
-         * Top-1 Precision: 0.500000
-         * MRR: 0.691993
-      * wiki qa who -> david on tan 2015 (dev result):
-         * Top-1 Precision: 0.733333
-         * MRR: 0.810317
-     * wiki qa who -> david on tan 2015 (test result):
-         * Top-1 Precision: 0.676471
-         * MRR: 0.783123
-
-
-
-
-      * wiki qa where only on tan 2015 (dev result):
-         * Top-1 Precision: 0.705882
-         * Length: 17.000000
-         * MRR: 0.818627
-      * wiki qa where only on tan 2015 (test result):
-         * Top-1 Precision: 0.500000
-         * Length: 22.000000
-         * MRR: 0.691919
-      * wiki qa where -> florida on tan 2015 (dev result):
-         * Top-1 Precision: 0.705882
-         * MRR: 0.813725
+        * wiki qa who only on tan 2015 (dev result):
+            * Top-1 Precision: 0.4
+            * Length: 15.000000
+            * MRR: 0.6433
+        * wiki qa who only on tan 2015 (test result):
+            * Top-1 Precision: 0.5
+            * Length: 34.000000
+            *  MRR: 0.6846
+        * wiki qa who -> William on tan 2015 (dev result):
+            * Top-1 Precision: 0.733333
+            * MRR: 0.817778
+        * wiki qa who -> william on tan 2015 (test result):
+            * Top-1 Precision: 0.500000
+            * MRR: 0.691993
+        * wiki qa who -> david on tan 2015 (dev result):
+            * Top-1 Precision: 0.733333
+            * MRR: 0.810317
+        * wiki qa who -> david on tan 2015 (test result):
+            * Top-1 Precision: 0.676471
+            * MRR: 0.783123
+        * wiki qa where only on tan 2015 (dev result):
+           * Top-1 Precision: 0.705882
+           * Length: 17.000000
+           * MRR: 0.818627
+        * wiki qa where only on tan 2015 (test result):
+           * Top-1 Precision: 0.500000
+           * Length: 22.000000
+           * MRR: 0.691919
+       * wiki qa where -> florida on tan 2015 (dev result):
+           * Top-1 Precision: 0.705882
+           * MRR: 0.813725
        * wiki qa where -> florida on tan 2015 (test result):
-         * Top-1 Precision: 0.681818
-         * MRR: 0.768905
+           * Top-1 Precision: 0.681818
+           * MRR: 0.768905
        * wiki qa where -> jamaica on tan 2015 (dev result):
-         * Top-1 Precision: 0.647059
-         * MRR: 0.779412
+           * Top-1 Precision: 0.647059
+           * MRR: 0.779412
        * wiki qa where -> jamaica on tan 2015 (test result):
-         * Top-1 Precision: 0.681818
-         * MRR: 0.766123
-  * all wiki qa on tan 2015 (dev result): 
-* Top-1 Precision: 0.460317
-* Length: 126.000000
-* MRR: 0.628810
-* MRR (who): 0.626667
-* Length (who): 15.000000
-* MRR (where): 0.676471
-* Length (where): 17.000000
-* MRR (when): 0.636364
-* Length (when): 11.000000
-* MRR (oth): 0.618434
-*Length (other): 83.000000
-* all wiki qa on tan 2015 (test result): 
-* Top-1 Precision: 0.465021
-* Length: 243.000000
-* MRR: 0.636479
-* MRR (who): 0.703654
-* Length (who): 34.000000
-* MRR (where): 0.475812
-* Length (where): 22.000000
-* MRR (when): 0.645312
-* Length (when): 16.000000
-* MRR (oth): 0.642967
-* Length (other): 171.000000
-* trec qa when only on tan 2015 (dev result): 
-Top-1 Precision: 0.846154
-* MRR: 0.923077
-* Length: 13.000000
-* MRR (when): 0.923077
-* Length (when): 13.000000
-* trec qa when only on tan 2015 (test result): 
-* Top-1 Precision: 0.684211
-* MRR: 0.811404
-* Length: 19.000000
-* MRR (when): 0.811404
-* Length (when): 19.000000
-
-     * trec qa when -> 1947-1956 on tan 2015 (dev result):
-         * Top-1 Precision: 0.846154
-         * MRR: 0.903846
-      * trec qa when -> 1947-1956 on tan 2015 (test result):
-         * Top-1 Precision: 0.684211
-         * MRR: 0.828947
-
-
-
-     * trec qa where only on tan 2015 (dev result): 
-       * Top-1 Precision: 0.777778
-       * MRR: 0.888889
-       * Length: 9.000000
-    * trec qa where only on tan 2015 (test result): 
-       * Top-1 Precision: 0.818182
-       * MRR: 0.893939
-       * Length: 11.000000
-    * trec qa where -> fussen on tan 2015 (dev result): 
-       * Top-1 Precision: 0.888889
-       *  MRR: 0.911111
-       * Length: 9.000000
-    * trec qa where -> fussen on tan 2015 (test result): 
-       * Top-1 Precision: 0.909091
-       * MRR: 0.922078
-       * Length: 11.000000
+           * Top-1 Precision: 0.681818
+           * MRR: 0.766123
+       * all wiki qa on tan 2015 (dev result): 
+           * Top-1 Precision: 0.460317
+           * Length: 126.000000
+           * MRR: 0.628810
+           * MRR (who): 0.626667
+           * Length (who): 15.000000
+           * MRR (where): 0.676471
+           * Length (where): 17.000000
+           * MRR (when): 0.636364
+           * Length (when): 11.000000
+           * MRR (oth): 0.618434
+           *Length (other): 83.000000
+       * all wiki qa on tan 2015 (test result): 
+           * Top-1 Precision: 0.465021
+           * Length: 243.000000
+           * MRR: 0.636479
+           * MRR (who): 0.703654
+           * Length (who): 34.000000
+           * MRR (where): 0.475812
+           * Length (where): 22.000000
+           * MRR (when): 0.645312
+           * Length (when): 16.000000
+           * MRR (oth): 0.642967
+           * Length (other): 171.000000
+       * trec qa when only on tan 2015 (dev result): 
+           * Top-1 Precision: 0.846154
+           * MRR: 0.923077
+           * Length: 13.000000
+           * MRR (when): 0.923077
+           * Length (when): 13.000000
+       * trec qa when only on tan 2015 (test result): 
+           * Top-1 Precision: 0.684211
+           * MRR: 0.811404
+           * Length: 19.000000
+           * MRR (when): 0.811404
+           * Length (when): 19.000000
+       * trec qa when -> 1947-1956 on tan 2015 (dev result):
+           * Top-1 Precision: 0.846154
+           * MRR: 0.903846
+       * trec qa when -> 1947-1956 on tan 2015 (test result):
+           * Top-1 Precision: 0.684211
+           * MRR: 0.828947
+      * trec qa where only on tan 2015 (dev result): 
+           * Top-1 Precision: 0.777778
+           * MRR: 0.888889
+           * Length: 9.000000
+      * trec qa where only on tan 2015 (test result): 
+           * Top-1 Precision: 0.818182
+           * MRR: 0.893939
+           * Length: 11.000000
+      * trec qa where -> fussen on tan 2015 (dev result): 
+           * Top-1 Precision: 0.888889
+           *  MRR: 0.911111
+           * Length: 9.000000
+      * trec qa where -> fussen on tan 2015 (test result): 
+           * Top-1 Precision: 0.909091
+           * MRR: 0.922078
+           * Length: 11.000000
 
 
 
@@ -184,33 +174,30 @@ Top-1 Precision: 0.846154
         * MRR: 0.9205
     *  trec qa who -> stenn on tan 2015 (test result):
         *  Top-1 Precision: 0.625
-        * MRR: 0.7343  
- 
-      
+        * MRR: 0.7343       
     * all trec qa on tan 2015 (dev result): 
-MRR: 0.808776
-Length: 78.000000
-MRR (who): 0.831169
-Length (who): 11.000000
-MRR (where): 0.861111
-Length (where): 9.000000
-MRR (when): 0.948718
-Length (when): 13.000000
-MRR (oth): 0.752407
-Length (other): 45.000000
-
-          * all trec qa on tan 2015 (test result): 
-Top-1 Precision: 0.752809
-MRR: 0.848348
-Length: 89.000000
-MRR (who): 0.736607
-Length (who): 8.000000
-MRR (where): 0.909091
-Length (where): 11.000000
-MRR (when): 0.843860
-Length (when): 19.000000
-MRR (oth): 0.854447
-Length (other): 51.000000
+        * MRR: 0.808776
+        * Length: 78.000000
+        * MRR (who): 0.831169
+        * Length (who): 11.000000
+        * MRR (where): 0.861111
+        * Length (where): 9.000000
+        * MRR (when): 0.948718
+        * Length (when): 13.000000
+        * MRR (oth): 0.752407
+        * Length (other): 45.000000
+     * all trec qa on tan 2015 (test result): 
+        * Top-1 Precision: 0.752809
+        * MRR: 0.848348
+        * Length: 89.000000
+        * MRR (who): 0.736607
+        * Length (who): 8.000000
+        * MRR (where): 0.909091
+        * Length (where): 11.000000
+        * MRR (when): 0.843860
+        * Length (when): 19.000000
+        * MRR (oth): 0.854447
+        * Length (other): 51.000000
 
 
   * 2017-1-18 / namgi
