@@ -1,3 +1,29 @@
+* 2017-02-12 /tam
+   * trec qa full set on tan 2015 (dev result): 
+      * Top-1 Precision: 0.692308
+      * MRR: 0.803755
+      * Length: 78.000000
+      * MRR (who): 0.810606
+      * Length (who): 11.000000
+      * MRR (where): 0.870370
+      * Length (where): 9.000000
+      * MRR (when): 0.858974
+      * Length (when): 13.000000
+      * MRR (oth): 0.772804
+      * Length (other): 45.000000
+   * trec qa full set on tan 2015 (test result): 
+      * Top-1 Precision: 0.662921
+      * MRR: 0.780249
+      * Length: 89.000000
+      * MRR (who): 0.604167
+      * Length (who): 8.000000
+      * MRR (where): 0.836364
+      * Length (where): 11.000000
+      * MRR (when): 0.707895
+      * Length (when): 19.000000
+      * MRR (oth): 0.822722
+
+
 * 2017-1-31 / namgi
   * Job Done
     * pairwise/wikiQA/original/glove embeddings
