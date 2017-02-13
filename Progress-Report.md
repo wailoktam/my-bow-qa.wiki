@@ -22,6 +22,18 @@
       * MRR (when): 0.707895
       * Length (when): 19.000000
       * MRR (oth): 0.822722
+   * trec qa mixed set wh sub-based on tan 2015 (dev result): 
+      * Top-1 Precision: 0.679487
+      * Length: 78.000000
+      * MRR: 0.793920
+   * trec qa mixed set wh sub-based on tan 2015 (test result): 
+      * Top-1 Precision: 0.752809
+      * Length: 89.000000
+      * MRR: 0.848577
+
+
+
+
 
 
 * 2017-1-31 / namgi
