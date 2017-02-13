@@ -1,4 +1,33 @@
 * 2017-02-12 /tam
+   * wiki qa full set on tan 2015 (dev result): 
+      * Top-1 Precision: 0.460317
+      * Length: 126.000000
+      * MRR: 0.627223
+      * MRR (who): 0.693056
+      * Length (who): 15.000000
+      * MRR (where): 0.655882
+      * Length (where): 17.000000
+      * MRR (when): 0.636364
+      * Length (when): 11.000000
+      * MRR (oth): 0.608244
+      * Length (other): 83.000000
+   * wiki qa full set on tan 2015 (test result): 
+      * Top-1 Precision: 0.427984
+      * Length: 243.000000
+      * MRR: 0.615273
+      * MRR (who): 0.632843
+      * Length (who): 34.000000
+      * MRR (where): 0.517659
+      * Length (where): 22.000000
+      * MRR (when): 0.660069
+      * Length (when): 16.000000
+      * MRR (oth): 0.620147
+      * Length (other): 171.000000
+
+
+
+
+
    * trec qa full set on tan 2015 (dev result): 
       * Top-1 Precision: 0.692308
       * MRR: 0.803755
