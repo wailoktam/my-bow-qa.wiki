@@ -23,6 +23,26 @@
       * Length (when): 16.000000
       * MRR (oth): 0.620147
       * Length (other): 171.000000
+   * wiki qa mixed set wh sub-based on tan 2015 (dev result): 
+      * Top-1 Precision: 0.459677
+      * Length: 124.000000
+      * MRR: 0.628226
+      * MRR (who): 0.733135
+      * Length (who): 30.000000
+      * MRR (when): 0.568182
+      * Length (when): 11.000000
+      * MRR (oth): 0.598264
+      * Length (other): 83.000000
+   * wiki qa mixed set wh sub-based on tan 2015 (dev result): 
+      * Top-1 Precision: 0.486275
+      * Length: 255.000000
+      * MRR: 0.657507
+      * MRR (who): 0.658725
+      * Length (who): 68.000000
+      * MRR (when): 0.753819
+      * Length (when): 16.000000
+      * MRR (oth): 0.648011
+      * Length (other): 171.000000
 
 
 
