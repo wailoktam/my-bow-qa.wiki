@@ -74,14 +74,35 @@
       * MRR (oth): 0.860957
       * Length (other): 51.000000
 
-   * trec qa mixed set wh sub-based on tan 2015 (dev result): 
-      * Top-1 Precision: 0.679487
+
+  * trec qa mixed set wh sub-based on tan 2015 (dev result): 
+      * Top-1 Precision: 0.756410
       * Length: 78.000000
-      * MRR: 0.793920
+      * MRR: 0.846810
+      * MRR (who): 0.795455
+      * Length (who): 11.000000
+      * MRR (where): 1.000000
+      * Length (where): 9.000000
+      * MRR (when): 0.871795
+      * Length (when): 13.000000
+      * MRR (oth): 0.821508
+      * Length (other): 45.000000
    * trec qa mixed set wh sub-based on tan 2015 (test result): 
-      * Top-1 Precision: 0.752809
+      * Top-1 Precision: 0.764045
       * Length: 89.000000
-      * MRR: 0.848577
+      * MRR: 0.838987
+      * MRR (who): 0.739583
+      * Length (who): 8.000000
+      * MRR (where): 0.927273
+      * Length (where): 11.000000
+      * MRR (when): 0.858396
+      * Length (when): 19.000000
+      * MRR (oth): 0.828308
+      * Length (other): 51.000000
+
+
+
+
 
 
 
