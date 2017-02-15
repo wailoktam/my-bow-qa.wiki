@@ -1,3 +1,23 @@
+* 2017-02-15 / namgi
+  * adopting WSI into QA
+    * main structure : https://github.com/jiweil/mutli-sense-embedding
+      * written by java & python
+      * normal embedding -> multi sense embedding codes exist
+    * candiate WSI embedding
+      * 1) https://github.com/jiweil/mutli-sense-embedding
+        * main one
+        * original paper : Do Multi-Sense Embeddings Improve Natural Language Understanding
+      * 2) https://github.com/lopuhin/python-adagram
+        * found at COLING2016, written by python
+        * original paper : Breaking Sticks and Ambiguities with Adaptive Skip-gram
+      * 3) https://bitbucket.org/salomons/wsd/overview
+        * found at COLING2016, written by python
+        * original paper : Word Sense Disambiguation using a Bidirectional LSTM
+  * to do
+    * create pipeline code to adopt structure into Wiki/TrecQA (Codekansas or Pairwise)
+    * check candidate embedding code/file whether it needs some revision or not
+
+
 * 2017-02-12 /tam
    * wiki qa full set on tan 2015 (dev result): 
       * Top-1 Precision: 0.460317
