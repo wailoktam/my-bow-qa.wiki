@@ -6,13 +6,13 @@
     * candiate WSI embedding
       * 1) https://github.com/jiweil/mutli-sense-embedding
         * main one
-        * original paper : Do Multi-Sense Embeddings Improve Natural Language Understanding
+        * original paper : [Do Multi-Sense Embeddings Improve Natural Language Understanding](https://arxiv.org/abs/1506.01070)
       * 2) https://github.com/lopuhin/python-adagram
         * found at COLING2016, written by python
-        * original paper : Breaking Sticks and Ambiguities with Adaptive Skip-gram
+        * original paper : [Breaking Sticks and Ambiguities with Adaptive Skip-gram](https://arxiv.org/abs/1502.07257)
       * 3) https://bitbucket.org/salomons/wsd/overview
         * found at COLING2016, written by python
-        * original paper : Word Sense Disambiguation using a Bidirectional LSTM
+        * original paper : [Word Sense Disambiguation using a Bidirectional LSTM](https://arxiv.org/abs/1606.03568)
   * to do
     * create pipeline code to adopt structure into Wiki/TrecQA (Codekansas or Pairwise)
     * check candidate embedding code/file whether it needs some revision or not
