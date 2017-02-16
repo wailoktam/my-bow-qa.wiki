@@ -1,4 +1,4 @@
-* 2017-02-15 / namgi
+* 2017-02-16 / namgi
   * adopting WSI into QA
     * main structure : https://github.com/jiweil/mutli-sense-embedding
       * written by java & python
