@@ -63,7 +63,18 @@
       * Length (when): 16.000000
       * MRR (oth): 0.648011
       * Length (other): 171.000000
-
+ * wiki qa fullset on rao 2016 (dev result): 
+      * map score: 0.68406
+      * mrr score: 0.68983
+ * wiki qa fullset on rao 2016 (test result): 
+      * who map score: 0.7893
+      * who mrr score: 0.7836
+      * where map score: 0.8009
+      * where mrr score: 0.8197
+      * when map score: 0.6258
+      * when mrr score: 0.6225
+      * map score: 0.6613
+      * mrr score: 0.6739
 
 
 
