@@ -10,9 +10,15 @@
       * 2) https://github.com/lopuhin/python-adagram
         * found at COLING2016, written by python
         * original paper : [Breaking Sticks and Ambiguities with Adaptive Skip-gram](https://arxiv.org/abs/1502.07257)
+      * 3) https://github.com/YauhenMinsk/NP-MSSG
+        * paper cited usually, written by scala
+        * original paper : [Efficient Non-parametric Estimation of Multiple Embeddings per Word in Vector Space](https://people.cs.umass.edu/~arvind/emnlp2014.pdf)
+      * 4) https://www.dmtk.io/word2vec_multi.html
+        * paper cited usually, written by C++
+        * original paper : [A probabilistic model for learning multi-prototype word embeddings](http://www.aclweb.org/anthology/C14-1016)
   * to do
     * create pipeline code to adopt structure into Wiki/TrecQA (Codekansas or Pairwise)
-    * check candidate embedding code/file whether it needs some revision or not
+    * check candidate embedding code/file whether I have ability to be able to use it or not
 
 
 * 2017-02-12 /tam
