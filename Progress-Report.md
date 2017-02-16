@@ -11,7 +11,7 @@
         * found at COLING2016, written by python
         * original paper : [Breaking Sticks and Ambiguities with Adaptive Skip-gram](https://arxiv.org/abs/1502.07257)
       * 3) https://github.com/YauhenMinsk/NP-MSSG
-        * paper cited usually, written by scala
+        * paper cited usually, written by scala, embedding download available
         * original paper : [Efficient Non-parametric Estimation of Multiple Embeddings per Word in Vector Space](https://people.cs.umass.edu/~arvind/emnlp2014.pdf)
       * 4) https://www.dmtk.io/word2vec_multi.html
         * paper cited usually, written by C++
