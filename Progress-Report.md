@@ -90,6 +90,29 @@
       * mrr score: 0.6200
       * test map score: 0.6745
       * mrr score: 0.6852
+    * trec qa full set on rao 2016 (dev result): 
+       * map score: 0.76989
+       * mrr score: 0.83661
+       * who test map score: 0.6309
+       * mrr score: 0.7500
+       * where test map score: 0.8798
+       * mrr score: 0.8939
+       * when test map score: 0.7444
+       * mrr score: 0.8684
+       * test map score: 0.7041
+       * mrr score: 0.8123
+    * trec qa mixedset on rao 2016 (test result): 
+       * dev map score: 0.82804
+       * mrr score: 0.89201
+       * who test map score: 0.7160
+       * mrr score: 0.7448
+       * where test map score: 0.8644
+       * mrr score: 0.8818
+       * when test map score: 0.7131
+       * mrr score: 0.7588
+       * test map score: 0.7916
+       * mrr score: 0.8438
+
 
 
 
