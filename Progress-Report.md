@@ -56,7 +56,7 @@
       * Length (when): 11.000000
       * MRR (oth): 0.598264
       * Length (other): 83.000000
-   * wiki qa mixed set wh sub-based on tan 2015 (dev result): 
+   * wiki qa mixed set wh sub-based on tan 2015 (test result): 
       * Top-1 Precision: 0.486275
       * Length: 255.000000
       * MRR: 0.657507
@@ -78,6 +78,18 @@
       * when mrr score: 0.6225
       * map score: 0.6613
       * mrr score: 0.6739
+* wiki qa mixed set wh sub-based  on rao 2016 (dev result): 
+      * map score: 0.69473
+      * mrr score: 0.70245
+* wiki qa mixed set wh sub-based  on rao 2016 (test result): 
+      * who test map score: 0.7507
+      * mrr score: 0.7451
+      * where test map score: 0.7462
+      * mrr score: 0.7629
+      * when test map score: 0.6225
+      * mrr score: 0.6200
+      * test map score: 0.6745
+      * mrr score: 0.6852
 
 
 
