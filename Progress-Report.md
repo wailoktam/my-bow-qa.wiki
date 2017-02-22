@@ -1,3 +1,14 @@
+* 2017-02-22 / namgi
+  * adopting WSI into QA
+    * candidate WSI embedding (new!) : http://lcl.uniroma1.it/nasari/
+      * provide embedding file
+      * not WSI methodology, but WSD (with babel/wordnet) methodology
+    * adding multi-sense-embedding code into pairwise code
+      * make multi sense embedding from GloVe & wikiQA data
+      * now writing lua code for pairwise      
+  * to do
+    * run pairwise with multi sense embedding and see result 
+
 * 2017-02-16 / namgi
   * adopting WSI into QA
     * main structure : https://github.com/jiweil/mutli-sense-embedding
