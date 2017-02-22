@@ -3,6 +3,7 @@
     * candidate WSI embedding (new!) : http://lcl.uniroma1.it/nasari/
       * provide embedding file
       * not WSI methodology, but WSD (with babel/wordnet) methodology
+      * better performance than WSI embeddings
     * adding multi-sense-embedding code into pairwise code
       * make multi sense embedding from GloVe & wikiQA data
       * now writing lua code for pairwise      
