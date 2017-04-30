@@ -1,3 +1,18 @@
+*2017-04-30 /tam
+   * wiki qa MixSet on rao 2016 (dev result): 
+      * map score: 0.69472
+      * mrr score: 0.70245
+   * wiki qa Mixset on rao 2016 (test result): 
+      * who map score: 0.7507
+      * who mrr score: 0.7451
+      * where map score: 0.7462
+      * where mrr score: 0.7629
+      * when map score: 0.6225
+      * when mrr score: 0.62
+      * map score: 0.6745
+      * mrr score: 0.6852
+
+
 * 2017-02-22 / namgi
   * adopting WSI into QA
     * candidate WSI embedding (new!) : http://lcl.uniroma1.it/nasari/
