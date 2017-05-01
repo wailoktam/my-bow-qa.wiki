@@ -1,3 +1,12 @@
+*2017-05-02 /tam
+ * wiki qa OrigSet on rao 2016 (dev result): 
+     * map score: 0.68560
+     * mrr score: 0.69450
+ *  wiki qa OrigSet on rao 2016 (test result): 
+     * map score: 0.6503
+     * mrr score: 0.6650
+
+
 *2017-04-30 /tam
    * wiki qa MixSet on rao 2016 (dev result): 
       * map score: 0.69472
