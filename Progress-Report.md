@@ -1,3 +1,33 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+*2017-05-04 /tam
+
+* trec qa MixSet on rao 2016 (dev result):
+    * map score: 0.84564
+    * mrr score: 0.90857
+* trec qa MixSet on rao 2016 (test result):
+    * who map score: 0.6602
+    * who mrr score: 0.6604
+    * where map score: 0.8668
+    * where mrr score: 0.8818
+    * when map score: 0.8061
+    * when mrr score: 0.8947
+    * map score: 0.8105
+    * mrr score: 0.8702
+
+
+
 *2017-05-02 /tam
  * wiki qa OrigSet on rao 2016 (dev result): 
      * map score: 0.68560
