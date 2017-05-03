@@ -13,6 +13,8 @@
 
 *2017-05-04 /tam
 
+
+
 * trec qa MixSet on rao 2016 (dev result):
     * map score: 0.84564
     * mrr score: 0.90857
