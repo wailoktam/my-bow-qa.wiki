@@ -1,4 +1,24 @@
 *2017-05-06 /tam
+
+* wiki qa OrigSet on tan 2015 (dev result):
+    * Top-1 Precision: 0.460317
+    * MRR: 0.632703
+    * MAP: 0.632204
+    * MRR (who): 0.642063
+    * MRR (where): 0.713235
+    * MRR (when): 0.704545
+    * MRR (oth): 0.604996
+
+* wiki qa OrigSet on tan 2015 (test result):
+    * Top-1 Precision: 0.456790
+    * MRR: 0.638041
+    * MAP: 0.627552
+    * MRR (who): 0.686800
+    * MRR (where): 0.512500
+    * MRR (when): 0.692187
+    * MRR (oth): 0.639432
+
+
 * wiki qa MixSet on tan 2015 (dev result):
     * Top-1 Precision: 0.532258
 　　* MRR: 0.673940
