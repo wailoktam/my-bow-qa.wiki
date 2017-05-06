@@ -1,3 +1,18 @@
+*2017-05-06 /tam
+* wiki qa MixSet on tan 2015 (dev result):
+    * Top-1 Precision: 0.532258
+　　* MRR: 0.673940
+    * MAP: 0.663290
+    * MRR (who): 0.773651
+    * MRR (when): 0.719697
+    * MRR (oth): 0.631835
+* wiki qa MixSet on tan 2015 (test result):
+    * Top-1 Precision: 0.501961
+    * MRR: 0.660382
+    * MAP: 0.651627
+    * MRR (who): 0.720437
+    * MRR (when): 0.733929
+    * MRR (oth): 0.629619
 
 
 
