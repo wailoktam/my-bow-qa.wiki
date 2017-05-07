@@ -27,13 +27,13 @@
     * MRR (oth): 0.752063
 
 * trec qa MixSet on tan 2015 (test result):
-* Top-1 Precision: 0.719101
-* MRR: 0.828525
-* MAP: 0.755468
-* MRR (who): 0.684524
-* MRR (where): 0.893939
-* MRR (when): 0.798246
-* MRR (oth): 0.848284
+    * Top-1 Precision: 0.719101
+    * MRR: 0.828525
+    * MAP: 0.755468
+    * MRR (who): 0.684524
+    * MRR (where): 0.893939
+    * MRR (when): 0.798246
+    * MRR (oth): 0.848284
 
 
 
