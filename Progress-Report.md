@@ -1,61 +1,45 @@
-17-05-06 19:55:53 :: ----- devG -----
-[====================]Top-1 Precision: 0.756410
-Length: 78.000000
-MRR: 0.851536
-MAP: 0.784976
-MRR (who): 0.939394
-Length (who): 11.000000
-MRR (where): 0.944444
-Length (where): 9.000000
-MRR (when): 0.897436
-Length (when): 13.000000
-MRR (oth): 0.798217
-Length (other): 45.000000
-2017-05-06 19:56:11 :: ----- testG -----
-[====================]Top-1 Precision: 0.640449
-Length: 89.000000
-MRR: 0.759320
-MAP: 0.712072
-MRR (who): 0.625000
-Length (who): 8.000000
-MRR (where): 0.881818
-Length (where): 11.000000
-MRR (when): 0.664244
-Length (when): 19.000000
-MRR (oth): 0.789389
-Length (other): 51.000000
+* 2017-05-06 /tam
+* trec qa OrigSet on tan 2015 (dev result):
+   * Top-1 Precision: 0.756410
+   * MRR: 0.851536
+   * MAP: 0.784976
+   * MRR (who): 0.939394
+   * MRR (where): 0.944444
+   * MRR (when): 0.897436
+   * MRR (oth): 0.798217
 
+* trec qa OrigSet on tan 2015 (test result):
+   * Top-1 Precision: 0.640449
+   * MRR: 0.759320
+   * MAP: 0.712072
+   * MRR (who): 0.625000
+   * MRR (where): 0.881818
+   * MRR (when): 0.664244
+   * MRR (oth): 0.789389
 
-2017-05-06 19:38:59 :: ----- testMixg -----
-[====================]Top-1 Precision: 0.719101
-Length: 89.000000
-MRR: 0.828525
-MAP: 0.755468
-MRR (who): 0.684524
-Length (who): 8.000000
-MRR (where): 0.893939
-Length (where): 11.000000
-MRR (when): 0.798246
-Length (when): 19.000000
-MRR (oth): 0.848284
-Length (other): 51.000000
-2017-05-06 19:39:14 :: ----- devMixg -----
-[====================]Top-1 Precision: 0.730769
-Length: 78.000000
-MRR: 0.829304
-MAP: 0.783980
-MRR (who): 0.876623
-Length (who): 11.000000
-MRR (where): 1.000000
-Length (where): 9.000000
-MRR (when): 0.938462
-Length (when): 13.000000
-MRR (oth): 0.752063
-Length (other): 45.000000
+* trec qa MixSet on tan 2015 (dev result):
+    * Top-1 Precision: 0.730769
+    * MRR: 0.829304
+    * MAP: 0.783980
+    * MRR (who): 0.876623
+    * MRR (where): 1.000000
+    * MRR (when): 0.938462
+    * MRR (oth): 0.752063
+
+* trec qa MixSet on tan 2015 (test result):
+* Top-1 Precision: 0.719101
+* MRR: 0.828525
+* MAP: 0.755468
+* MRR (who): 0.684524
+* MRR (where): 0.893939
+* MRR (when): 0.798246
+* MRR (oth): 0.848284
 
 
 
-*2017-05-06 /tam
+
+
+* 2017-05-06 /tam
 
 * wiki qa OrigSet on tan 2015 (dev result):
     * Top-1 Precision: 0.460317
