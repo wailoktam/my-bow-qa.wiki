@@ -1,9 +1,9 @@
-[Wiki Section Administered by Miyao Lab](https://github.com/mynlp/qa/wiki/QA-System-Wiki---Miyao-Lab)   
-* [paper submitted to this year's ijcai](https://github.com/mynlp/qa/files/795608/ijcai.pdf)
-* [progress report](https://github.com/mynlp/qa/wiki/Progress-Report)
+[Wiki Section Administered by Miyao Lab](https://github.com/wailoktam/my-bow-qa/wiki/QA-System-Wiki---Miyao-Lab)   
+* [paper submitted to this year's ijcai](https://github.com/wailoktam/my-bow-qa/files/795608/ijcai.pdf)
+* [progress report](https://github.com/wailoktam/my-bow-qa/wiki/Progress-Report)
 * tasks
-    * [Query Parsing](https://github.com/mynlp/qa/wiki/Query-Parsing)
-    * [Document Retrieval](https://github.com/mynlp/qa/wiki/Document-Retrieval) 
+    * [Query Parsing](https://github.com/wailoktam/qa/wiki/Query-Parsing)
+    * [Document Retrieval](https://github.com/wailoktam/qa/wiki/Document-Retrieval) 
     * Answer Generation
 
  
